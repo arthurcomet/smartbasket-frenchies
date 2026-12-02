@@ -1,0 +1,16 @@
+method,hit@5_%,hit@10_%,recs_that_are_top100_best_sellers_%,baskets_with_a_recommendation_%
+Best-sellers,5.08,7.38,100.0,100.0
+Confidence (week 11),7.44,10.89,83.7,96.3
+Lift (week 11),3.65,5.41,12.1,96.3
+"Confidence, lift >= 1.5",7.07,10.35,84.4,95.3
+"Confidence, lift >= 2",6.78,9.77,80.6,94.3
+"Confidence, lift >= 3",5.46,7.89,64.3,93.0
+"Confidence, lift >= 4",4.94,6.85,44.8,91.3
+Confidence x log(lift),6.79,10.18,64.6,96.3
+Confidence (week 11) + best-sellers,7.53,11.05,84.9,100.0
+Lift (week 11) + best-sellers,3.74,5.57,18.7,100.0
+"Confidence, lift >= 1.5 + best-sellers",7.19,10.57,85.7,100.0
+"Confidence, lift >= 2 + best-sellers",6.97,10.07,82.5,100.0
+"Confidence, lift >= 3 + best-sellers",5.73,8.41,69.0,100.0
+"Confidence, lift >= 4 + best-sellers",5.35,7.73,54.3,100.0
+Confidence x log(lift) + best-sellers,6.88,10.34,67.3,100.0

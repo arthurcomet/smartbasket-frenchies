@@ -1,0 +1,1250 @@
+{
+ "0": [
+  {
+   "product": "Organic Kiwi",
+   "share_at_hour_pct": 0.201,
+   "trend_score": 1.3
+  },
+  {
+   "product": "Spring Water",
+   "share_at_hour_pct": 0.222,
+   "trend_score": 1.28
+  },
+  {
+   "product": "Organic Tomato Cluster",
+   "share_at_hour_pct": 0.246,
+   "trend_score": 1.24
+  },
+  {
+   "product": "Organic Red Onion",
+   "share_at_hour_pct": 0.254,
+   "trend_score": 1.23
+  },
+  {
+   "product": "Organic Blackberries",
+   "share_at_hour_pct": 0.221,
+   "trend_score": 1.16
+  },
+  {
+   "product": "Carrots",
+   "share_at_hour_pct": 0.258,
+   "trend_score": 1.15
+  },
+  {
+   "product": "Organic Red Bell Pepper",
+   "share_at_hour_pct": 0.202,
+   "trend_score": 1.14
+  },
+  {
+   "product": "Organic Cilantro",
+   "share_at_hour_pct": 0.243,
+   "trend_score": 1.13
+  },
+  {
+   "product": "Cucumber Kirby",
+   "share_at_hour_pct": 0.334,
+   "trend_score": 1.11
+  },
+  {
+   "product": "Organic Grape Tomatoes",
+   "share_at_hour_pct": 0.287,
+   "trend_score": 1.11
+  }
+ ],
+ "1": [
+  {
+   "product": "Spring Water",
+   "share_at_hour_pct": 0.243,
+   "trend_score": 1.4
+  },
+  {
+   "product": "Organic Ginger Root",
+   "share_at_hour_pct": 0.203,
+   "trend_score": 1.26
+  },
+  {
+   "product": "Organic Tomato Cluster",
+   "share_at_hour_pct": 0.243,
+   "trend_score": 1.22
+  },
+  {
+   "product": "Organic Granny Smith Apple",
+   "share_at_hour_pct": 0.221,
+   "trend_score": 1.22
+  },
+  {
+   "product": "Organic Blackberries",
+   "share_at_hour_pct": 0.228,
+   "trend_score": 1.2
+  },
+  {
+   "product": "Organic Red Onion",
+   "share_at_hour_pct": 0.246,
+   "trend_score": 1.19
+  },
+  {
+   "product": "Michigan Organic Kale",
+   "share_at_hour_pct": 0.244,
+   "trend_score": 1.17
+  },
+  {
+   "product": "Organic Cilantro",
+   "share_at_hour_pct": 0.239,
+   "trend_score": 1.11
+  },
+  {
+   "product": "Organic Baby Spinach",
+   "share_at_hour_pct": 0.823,
+   "trend_score": 1.1
+  },
+  {
+   "product": "Cucumber Kirby",
+   "share_at_hour_pct": 0.327,
+   "trend_score": 1.09
+  }
+ ],
+ "2": [
+  {
+   "product": "Spring Water",
+   "share_at_hour_pct": 0.241,
+   "trend_score": 1.39
+  },
+  {
+   "product": "Organic Kiwi",
+   "share_at_hour_pct": 0.205,
+   "trend_score": 1.32
+  },
+  {
+   "product": "Organic Red Onion",
+   "share_at_hour_pct": 0.248,
+   "trend_score": 1.2
+  },
+  {
+   "product": "Organic Lemon",
+   "share_at_hour_pct": 0.294,
+   "trend_score": 1.08
+  },
+  {
+   "product": "Organic Baby Arugula",
+   "share_at_hour_pct": 0.241,
+   "trend_score": 1.07
+  },
+  {
+   "product": "Organic Tomato Cluster",
+   "share_at_hour_pct": 0.21,
+   "trend_score": 1.06
+  },
+  {
+   "product": "Organic Grape Tomatoes",
+   "share_at_hour_pct": 0.268,
+   "trend_score": 1.03
+  },
+  {
+   "product": "Michigan Organic Kale",
+   "share_at_hour_pct": 0.213,
+   "trend_score": 1.02
+  },
+  {
+   "product": "Carrots",
+   "share_at_hour_pct": 0.229,
+   "trend_score": 1.02
+  },
+  {
+   "product": "Organic Garlic",
+   "share_at_hour_pct": 0.343,
+   "trend_score": 1.01
+  }
+ ],
+ "3": [
+  {
+   "product": "Spring Water",
+   "share_at_hour_pct": 0.246,
+   "trend_score": 1.42
+  },
+  {
+   "product": "Organic Tomato Cluster",
+   "share_at_hour_pct": 0.24,
+   "trend_score": 1.2
+  },
+  {
+   "product": "Organic Cilantro",
+   "share_at_hour_pct": 0.244,
+   "trend_score": 1.13
+  },
+  {
+   "product": "Carrots",
+   "share_at_hour_pct": 0.244,
+   "trend_score": 1.09
+  },
+  {
+   "product": "Organic Red Onion",
+   "share_at_hour_pct": 0.22,
+   "trend_score": 1.07
+  },
+  {
+   "product": "Yellow Onions",
+   "share_at_hour_pct": 0.236,
+   "trend_score": 1.04
+  },
+  {
+   "product": "Organic Small Bunch Celery",
+   "share_at_hour_pct": 0.214,
+   "trend_score": 1.02
+  },
+  {
+   "product": "Organic Garlic",
+   "share_at_hour_pct": 0.339,
+   "trend_score": 1.0
+  },
+  {
+   "product": "Organic Baby Spinach",
+   "share_at_hour_pct": 0.746,
+   "trend_score": 1.0
+  },
+  {
+   "product": "Organic Blueberries",
+   "share_at_hour_pct": 0.308,
+   "trend_score": 1.0
+  }
+ ],
+ "4": [
+  {
+   "product": "Green Bell Pepper",
+   "share_at_hour_pct": 0.208,
+   "trend_score": 1.22
+  },
+  {
+   "product": "Spring Water",
+   "share_at_hour_pct": 0.21,
+   "trend_score": 1.21
+  },
+  {
+   "product": "Organic Blackberries",
+   "share_at_hour_pct": 0.231,
+   "trend_score": 1.21
+  },
+  {
+   "product": "Organic Cucumber",
+   "share_at_hour_pct": 0.287,
+   "trend_score": 1.16
+  },
+  {
+   "product": "Organic Granny Smith Apple",
+   "share_at_hour_pct": 0.21,
+   "trend_score": 1.16
+  },
+  {
+   "product": "Organic Baby Carrots",
+   "share_at_hour_pct": 0.267,
+   "trend_score": 1.12
+  },
+  {
+   "product": "Organic Italian Parsley Bunch",
+   "share_at_hour_pct": 0.206,
+   "trend_score": 1.1
+  },
+  {
+   "product": "Cucumber Kirby",
+   "share_at_hour_pct": 0.315,
+   "trend_score": 1.05
+  },
+  {
+   "product": "Organic Cilantro",
+   "share_at_hour_pct": 0.223,
+   "trend_score": 1.04
+  },
+  {
+   "product": "Organic Lemon",
+   "share_at_hour_pct": 0.282,
+   "trend_score": 1.04
+  }
+ ],
+ "5": [
+  {
+   "product": "Organic Italian Parsley Bunch",
+   "share_at_hour_pct": 0.226,
+   "trend_score": 1.21
+  },
+  {
+   "product": "Strawberries",
+   "share_at_hour_pct": 0.513,
+   "trend_score": 1.16
+  },
+  {
+   "product": "Organic Baby Carrots",
+   "share_at_hour_pct": 0.276,
+   "trend_score": 1.16
+  },
+  {
+   "product": "Cucumber Kirby",
+   "share_at_hour_pct": 0.346,
+   "trend_score": 1.15
+  },
+  {
+   "product": "Fresh Cauliflower",
+   "share_at_hour_pct": 0.249,
+   "trend_score": 1.13
+  },
+  {
+   "product": "Apple Honeycrisp Organic",
+   "share_at_hour_pct": 0.294,
+   "trend_score": 1.12
+  },
+  {
+   "product": "Organic Small Bunch Celery",
+   "share_at_hour_pct": 0.232,
+   "trend_score": 1.1
+  },
+  {
+   "product": "Organic Blueberries",
+   "share_at_hour_pct": 0.333,
+   "trend_score": 1.08
+  },
+  {
+   "product": "Organic Cucumber",
+   "share_at_hour_pct": 0.262,
+   "trend_score": 1.06
+  },
+  {
+   "product": "Organic Large Extra Fancy Fuji Apple",
+   "share_at_hour_pct": 0.245,
+   "trend_score": 1.06
+  }
+ ],
+ "6": [
+  {
+   "product": "Raspberries",
+   "share_at_hour_pct": 0.222,
+   "trend_score": 1.25
+  },
+  {
+   "product": "Organic Whole Milk",
+   "share_at_hour_pct": 0.521,
+   "trend_score": 1.23
+  },
+  {
+   "product": "Organic Large Extra Fancy Fuji Apple",
+   "share_at_hour_pct": 0.284,
+   "trend_score": 1.22
+  },
+  {
+   "product": "Organic Whole String Cheese",
+   "share_at_hour_pct": 0.221,
+   "trend_score": 1.2
+  },
+  {
+   "product": "Organic Granny Smith Apple",
+   "share_at_hour_pct": 0.211,
+   "trend_score": 1.16
+  },
+  {
+   "product": "Organic Strawberries",
+   "share_at_hour_pct": 0.946,
+   "trend_score": 1.16
+  },
+  {
+   "product": "Organic Raspberries",
+   "share_at_hour_pct": 0.49,
+   "trend_score": 1.16
+  },
+  {
+   "product": "Organic Baby Carrots",
+   "share_at_hour_pct": 0.273,
+   "trend_score": 1.15
+  },
+  {
+   "product": "Seedless Red Grapes",
+   "share_at_hour_pct": 0.291,
+   "trend_score": 1.14
+  },
+  {
+   "product": "Organic Blackberries",
+   "share_at_hour_pct": 0.216,
+   "trend_score": 1.13
+  }
+ ],
+ "7": [
+  {
+   "product": "Organic Whole Milk",
+   "share_at_hour_pct": 0.548,
+   "trend_score": 1.29
+  },
+  {
+   "product": "Organic Whole String Cheese",
+   "share_at_hour_pct": 0.23,
+   "trend_score": 1.25
+  },
+  {
+   "product": "Organic Raspberries",
+   "share_at_hour_pct": 0.525,
+   "trend_score": 1.24
+  },
+  {
+   "product": "Organic Strawberries",
+   "share_at_hour_pct": 1.002,
+   "trend_score": 1.23
+  },
+  {
+   "product": "Raspberries",
+   "share_at_hour_pct": 0.216,
+   "trend_score": 1.22
+  },
+  {
+   "product": "Organic Large Extra Fancy Fuji Apple",
+   "share_at_hour_pct": 0.28,
+   "trend_score": 1.21
+  },
+  {
+   "product": "100% Whole Wheat Bread",
+   "share_at_hour_pct": 0.223,
+   "trend_score": 1.19
+  },
+  {
+   "product": "Organic Gala Apples",
+   "share_at_hour_pct": 0.265,
+   "trend_score": 1.18
+  },
+  {
+   "product": "Strawberries",
+   "share_at_hour_pct": 0.515,
+   "trend_score": 1.17
+  },
+  {
+   "product": "Apple Honeycrisp Organic",
+   "share_at_hour_pct": 0.305,
+   "trend_score": 1.16
+  }
+ ],
+ "8": [
+  {
+   "product": "Organic Half & Half",
+   "share_at_hour_pct": 0.297,
+   "trend_score": 1.25
+  },
+  {
+   "product": "Half & Half",
+   "share_at_hour_pct": 0.256,
+   "trend_score": 1.2
+  },
+  {
+   "product": "Organic Whole Milk",
+   "share_at_hour_pct": 0.508,
+   "trend_score": 1.2
+  },
+  {
+   "product": "Raspberries",
+   "share_at_hour_pct": 0.211,
+   "trend_score": 1.19
+  },
+  {
+   "product": "Organic Raspberries",
+   "share_at_hour_pct": 0.494,
+   "trend_score": 1.17
+  },
+  {
+   "product": "Organic Whole String Cheese",
+   "share_at_hour_pct": 0.211,
+   "trend_score": 1.14
+  },
+  {
+   "product": "Organic Large Extra Fancy Fuji Apple",
+   "share_at_hour_pct": 0.265,
+   "trend_score": 1.14
+  },
+  {
+   "product": "Organic Fuji Apple",
+   "share_at_hour_pct": 0.315,
+   "trend_score": 1.14
+  },
+  {
+   "product": "Apple Honeycrisp Organic",
+   "share_at_hour_pct": 0.299,
+   "trend_score": 1.14
+  },
+  {
+   "product": "100% Whole Wheat Bread",
+   "share_at_hour_pct": 0.214,
+   "trend_score": 1.14
+  }
+ ],
+ "9": [
+  {
+   "product": "Organic Half & Half",
+   "share_at_hour_pct": 0.325,
+   "trend_score": 1.37
+  },
+  {
+   "product": "Half & Half",
+   "share_at_hour_pct": 0.274,
+   "trend_score": 1.29
+  },
+  {
+   "product": "Organic Fuji Apple",
+   "share_at_hour_pct": 0.327,
+   "trend_score": 1.18
+  },
+  {
+   "product": "Sparkling Water Grapefruit",
+   "share_at_hour_pct": 0.272,
+   "trend_score": 1.16
+  },
+  {
+   "product": "Raspberries",
+   "share_at_hour_pct": 0.202,
+   "trend_score": 1.14
+  },
+  {
+   "product": "Honeycrisp Apple",
+   "share_at_hour_pct": 0.271,
+   "trend_score": 1.09
+  },
+  {
+   "product": "Organic Gala Apples",
+   "share_at_hour_pct": 0.243,
+   "trend_score": 1.08
+  },
+  {
+   "product": "Apple Honeycrisp Organic",
+   "share_at_hour_pct": 0.281,
+   "trend_score": 1.07
+  },
+  {
+   "product": "Banana",
+   "share_at_hour_pct": 1.546,
+   "trend_score": 1.06
+  },
+  {
+   "product": "Strawberries",
+   "share_at_hour_pct": 0.467,
+   "trend_score": 1.06
+  }
+ ],
+ "10": [
+  {
+   "product": "Organic Half & Half",
+   "share_at_hour_pct": 0.293,
+   "trend_score": 1.24
+  },
+  {
+   "product": "Half & Half",
+   "share_at_hour_pct": 0.25,
+   "trend_score": 1.17
+  },
+  {
+   "product": "Sparkling Water Grapefruit",
+   "share_at_hour_pct": 0.267,
+   "trend_score": 1.14
+  },
+  {
+   "product": "Organic Fuji Apple",
+   "share_at_hour_pct": 0.307,
+   "trend_score": 1.11
+  },
+  {
+   "product": "Seedless Red Grapes",
+   "share_at_hour_pct": 0.265,
+   "trend_score": 1.04
+  },
+  {
+   "product": "Honeycrisp Apple",
+   "share_at_hour_pct": 0.256,
+   "trend_score": 1.03
+  },
+  {
+   "product": "Organic Gala Apples",
+   "share_at_hour_pct": 0.232,
+   "trend_score": 1.03
+  },
+  {
+   "product": "Organic Baby Carrots",
+   "share_at_hour_pct": 0.242,
+   "trend_score": 1.02
+  },
+  {
+   "product": "Organic Cilantro",
+   "share_at_hour_pct": 0.218,
+   "trend_score": 1.02
+  },
+  {
+   "product": "Apple Honeycrisp Organic",
+   "share_at_hour_pct": 0.267,
+   "trend_score": 1.02
+  }
+ ],
+ "11": [
+  {
+   "product": "Organic Half & Half",
+   "share_at_hour_pct": 0.257,
+   "trend_score": 1.09
+  },
+  {
+   "product": "Half & Half",
+   "share_at_hour_pct": 0.229,
+   "trend_score": 1.07
+  },
+  {
+   "product": "Organic Italian Parsley Bunch",
+   "share_at_hour_pct": 0.2,
+   "trend_score": 1.07
+  },
+  {
+   "product": "Sparkling Water Grapefruit",
+   "share_at_hour_pct": 0.248,
+   "trend_score": 1.06
+  },
+  {
+   "product": "Organic Cilantro",
+   "share_at_hour_pct": 0.225,
+   "trend_score": 1.05
+  },
+  {
+   "product": "Organic Yellow Onion",
+   "share_at_hour_pct": 0.364,
+   "trend_score": 1.04
+  },
+  {
+   "product": "Large Lemon",
+   "share_at_hour_pct": 0.489,
+   "trend_score": 1.04
+  },
+  {
+   "product": "Organic Red Onion",
+   "share_at_hour_pct": 0.215,
+   "trend_score": 1.04
+  },
+  {
+   "product": "Yellow Onions",
+   "share_at_hour_pct": 0.234,
+   "trend_score": 1.04
+  },
+  {
+   "product": "Organic Garlic",
+   "share_at_hour_pct": 0.349,
+   "trend_score": 1.03
+  }
+ ],
+ "12": [
+  {
+   "product": "Organic Red Onion",
+   "share_at_hour_pct": 0.225,
+   "trend_score": 1.09
+  },
+  {
+   "product": "Yellow Onions",
+   "share_at_hour_pct": 0.247,
+   "trend_score": 1.09
+  },
+  {
+   "product": "Organic Italian Parsley Bunch",
+   "share_at_hour_pct": 0.202,
+   "trend_score": 1.08
+  },
+  {
+   "product": "Organic Cilantro",
+   "share_at_hour_pct": 0.23,
+   "trend_score": 1.07
+  },
+  {
+   "product": "Organic Garlic",
+   "share_at_hour_pct": 0.363,
+   "trend_score": 1.07
+  },
+  {
+   "product": "Organic Yellow Onion",
+   "share_at_hour_pct": 0.374,
+   "trend_score": 1.07
+  },
+  {
+   "product": "Limes",
+   "share_at_hour_pct": 0.462,
+   "trend_score": 1.06
+  },
+  {
+   "product": "Large Lemon",
+   "share_at_hour_pct": 0.498,
+   "trend_score": 1.06
+  },
+  {
+   "product": "Organic Small Bunch Celery",
+   "share_at_hour_pct": 0.219,
+   "trend_score": 1.04
+  },
+  {
+   "product": "Asparagus",
+   "share_at_hour_pct": 0.216,
+   "trend_score": 1.04
+  }
+ ],
+ "13": [
+  {
+   "product": "Organic Yellow Onion",
+   "share_at_hour_pct": 0.378,
+   "trend_score": 1.08
+  },
+  {
+   "product": "Organic Garlic",
+   "share_at_hour_pct": 0.364,
+   "trend_score": 1.08
+  },
+  {
+   "product": "Limes",
+   "share_at_hour_pct": 0.46,
+   "trend_score": 1.06
+  },
+  {
+   "product": "Yellow Onions",
+   "share_at_hour_pct": 0.238,
+   "trend_score": 1.05
+  },
+  {
+   "product": "Asparagus",
+   "share_at_hour_pct": 0.218,
+   "trend_score": 1.05
+  },
+  {
+   "product": "Organic Cilantro",
+   "share_at_hour_pct": 0.225,
+   "trend_score": 1.05
+  },
+  {
+   "product": "Organic Small Bunch Celery",
+   "share_at_hour_pct": 0.218,
+   "trend_score": 1.04
+  },
+  {
+   "product": "Organic Baby Arugula",
+   "share_at_hour_pct": 0.231,
+   "trend_score": 1.03
+  },
+  {
+   "product": "Organic Avocado",
+   "share_at_hour_pct": 0.561,
+   "trend_score": 1.03
+  },
+  {
+   "product": "Organic Zucchini",
+   "share_at_hour_pct": 0.333,
+   "trend_score": 1.03
+  }
+ ],
+ "14": [
+  {
+   "product": "Organic Garlic",
+   "share_at_hour_pct": 0.366,
+   "trend_score": 1.08
+  },
+  {
+   "product": "Asparagus",
+   "share_at_hour_pct": 0.224,
+   "trend_score": 1.08
+  },
+  {
+   "product": "Organic Yellow Onion",
+   "share_at_hour_pct": 0.373,
+   "trend_score": 1.07
+  },
+  {
+   "product": "Limes",
+   "share_at_hour_pct": 0.453,
+   "trend_score": 1.04
+  },
+  {
+   "product": "Organic Cucumber",
+   "share_at_hour_pct": 0.258,
+   "trend_score": 1.04
+  },
+  {
+   "product": "Yellow Onions",
+   "share_at_hour_pct": 0.234,
+   "trend_score": 1.04
+  },
+  {
+   "product": "Sparkling Water Grapefruit",
+   "share_at_hour_pct": 0.243,
+   "trend_score": 1.04
+  },
+  {
+   "product": "Large Lemon",
+   "share_at_hour_pct": 0.488,
+   "trend_score": 1.04
+  },
+  {
+   "product": "Organic Zucchini",
+   "share_at_hour_pct": 0.335,
+   "trend_score": 1.03
+  },
+  {
+   "product": "Organic Baby Arugula",
+   "share_at_hour_pct": 0.232,
+   "trend_score": 1.03
+  }
+ ],
+ "15": [
+  {
+   "product": "Asparagus",
+   "share_at_hour_pct": 0.22,
+   "trend_score": 1.06
+  },
+  {
+   "product": "Organic Yellow Onion",
+   "share_at_hour_pct": 0.37,
+   "trend_score": 1.06
+  },
+  {
+   "product": "Organic Garlic",
+   "share_at_hour_pct": 0.357,
+   "trend_score": 1.05
+  },
+  {
+   "product": "Limes",
+   "share_at_hour_pct": 0.456,
+   "trend_score": 1.05
+  },
+  {
+   "product": "Organic Baby Arugula",
+   "share_at_hour_pct": 0.233,
+   "trend_score": 1.04
+  },
+  {
+   "product": "Organic Hass Avocado",
+   "share_at_hour_pct": 0.684,
+   "trend_score": 1.04
+  },
+  {
+   "product": "Organic Grape Tomatoes",
+   "share_at_hour_pct": 0.269,
+   "trend_score": 1.04
+  },
+  {
+   "product": "Large Lemon",
+   "share_at_hour_pct": 0.487,
+   "trend_score": 1.03
+  },
+  {
+   "product": "Organic Zucchini",
+   "share_at_hour_pct": 0.335,
+   "trend_score": 1.03
+  },
+  {
+   "product": "Michigan Organic Kale",
+   "share_at_hour_pct": 0.215,
+   "trend_score": 1.03
+  }
+ ],
+ "16": [
+  {
+   "product": "Organic Baby Arugula",
+   "share_at_hour_pct": 0.239,
+   "trend_score": 1.06
+  },
+  {
+   "product": "Organic Tomato Cluster",
+   "share_at_hour_pct": 0.209,
+   "trend_score": 1.05
+  },
+  {
+   "product": "Michigan Organic Kale",
+   "share_at_hour_pct": 0.218,
+   "trend_score": 1.05
+  },
+  {
+   "product": "Cucumber Kirby",
+   "share_at_hour_pct": 0.313,
+   "trend_score": 1.04
+  },
+  {
+   "product": "Sparkling Water Grapefruit",
+   "share_at_hour_pct": 0.243,
+   "trend_score": 1.04
+  },
+  {
+   "product": "Organic Avocado",
+   "share_at_hour_pct": 0.564,
+   "trend_score": 1.03
+  },
+  {
+   "product": "Organic Garlic",
+   "share_at_hour_pct": 0.349,
+   "trend_score": 1.03
+  },
+  {
+   "product": "Organic Lemon",
+   "share_at_hour_pct": 0.279,
+   "trend_score": 1.03
+  },
+  {
+   "product": "Yellow Onions",
+   "share_at_hour_pct": 0.233,
+   "trend_score": 1.03
+  },
+  {
+   "product": "Limes",
+   "share_at_hour_pct": 0.446,
+   "trend_score": 1.03
+  }
+ ],
+ "17": [
+  {
+   "product": "Michigan Organic Kale",
+   "share_at_hour_pct": 0.224,
+   "trend_score": 1.08
+  },
+  {
+   "product": "Organic Tomato Cluster",
+   "share_at_hour_pct": 0.211,
+   "trend_score": 1.06
+  },
+  {
+   "product": "Asparagus",
+   "share_at_hour_pct": 0.217,
+   "trend_score": 1.04
+  },
+  {
+   "product": "Cucumber Kirby",
+   "share_at_hour_pct": 0.311,
+   "trend_score": 1.04
+  },
+  {
+   "product": "Organic Avocado",
+   "share_at_hour_pct": 0.559,
+   "trend_score": 1.03
+  },
+  {
+   "product": "Organic Baby Arugula",
+   "share_at_hour_pct": 0.229,
+   "trend_score": 1.02
+  },
+  {
+   "product": "Yellow Onions",
+   "share_at_hour_pct": 0.23,
+   "trend_score": 1.02
+  },
+  {
+   "product": "Organic Hass Avocado",
+   "share_at_hour_pct": 0.67,
+   "trend_score": 1.02
+  },
+  {
+   "product": "Banana",
+   "share_at_hour_pct": 1.47,
+   "trend_score": 1.01
+  },
+  {
+   "product": "Organic Cucumber",
+   "share_at_hour_pct": 0.249,
+   "trend_score": 1.0
+  }
+ ],
+ "18": [
+  {
+   "product": "Spring Water",
+   "share_at_hour_pct": 0.212,
+   "trend_score": 1.23
+  },
+  {
+   "product": "Organic Tomato Cluster",
+   "share_at_hour_pct": 0.213,
+   "trend_score": 1.07
+  },
+  {
+   "product": "Michigan Organic Kale",
+   "share_at_hour_pct": 0.22,
+   "trend_score": 1.05
+  },
+  {
+   "product": "Cucumber Kirby",
+   "share_at_hour_pct": 0.31,
+   "trend_score": 1.03
+  },
+  {
+   "product": "Banana",
+   "share_at_hour_pct": 1.5,
+   "trend_score": 1.03
+  },
+  {
+   "product": "Organic Avocado",
+   "share_at_hour_pct": 0.559,
+   "trend_score": 1.02
+  },
+  {
+   "product": "Organic Baby Arugula",
+   "share_at_hour_pct": 0.227,
+   "trend_score": 1.01
+  },
+  {
+   "product": "Organic Baby Spinach",
+   "share_at_hour_pct": 0.753,
+   "trend_score": 1.01
+  },
+  {
+   "product": "Organic Blueberries",
+   "share_at_hour_pct": 0.31,
+   "trend_score": 1.01
+  },
+  {
+   "product": "Organic Lemon",
+   "share_at_hour_pct": 0.271,
+   "trend_score": 1.0
+  }
+ ],
+ "19": [
+  {
+   "product": "Spring Water",
+   "share_at_hour_pct": 0.214,
+   "trend_score": 1.24
+  },
+  {
+   "product": "Cucumber Kirby",
+   "share_at_hour_pct": 0.315,
+   "trend_score": 1.05
+  },
+  {
+   "product": "Michigan Organic Kale",
+   "share_at_hour_pct": 0.217,
+   "trend_score": 1.04
+  },
+  {
+   "product": "Organic Avocado",
+   "share_at_hour_pct": 0.561,
+   "trend_score": 1.03
+  },
+  {
+   "product": "Banana",
+   "share_at_hour_pct": 1.493,
+   "trend_score": 1.02
+  },
+  {
+   "product": "Organic Tomato Cluster",
+   "share_at_hour_pct": 0.203,
+   "trend_score": 1.02
+  },
+  {
+   "product": "Organic Strawberries",
+   "share_at_hour_pct": 0.833,
+   "trend_score": 1.02
+  },
+  {
+   "product": "Organic Blueberries",
+   "share_at_hour_pct": 0.314,
+   "trend_score": 1.02
+  },
+  {
+   "product": "Organic Hass Avocado",
+   "share_at_hour_pct": 0.667,
+   "trend_score": 1.01
+  },
+  {
+   "product": "Bag of Organic Bananas",
+   "share_at_hour_pct": 1.176,
+   "trend_score": 1.0
+  }
+ ],
+ "20": [
+  {
+   "product": "Organic Whole Milk",
+   "share_at_hour_pct": 0.49,
+   "trend_score": 1.15
+  },
+  {
+   "product": "Organic Blueberries",
+   "share_at_hour_pct": 0.347,
+   "trend_score": 1.12
+  },
+  {
+   "product": "Organic Strawberries",
+   "share_at_hour_pct": 0.894,
+   "trend_score": 1.09
+  },
+  {
+   "product": "Organic Blackberries",
+   "share_at_hour_pct": 0.204,
+   "trend_score": 1.07
+  },
+  {
+   "product": "Organic Raspberries",
+   "share_at_hour_pct": 0.453,
+   "trend_score": 1.07
+  },
+  {
+   "product": "Organic Grape Tomatoes",
+   "share_at_hour_pct": 0.274,
+   "trend_score": 1.06
+  },
+  {
+   "product": "Organic Hass Avocado",
+   "share_at_hour_pct": 0.694,
+   "trend_score": 1.05
+  },
+  {
+   "product": "Organic Gala Apples",
+   "share_at_hour_pct": 0.237,
+   "trend_score": 1.05
+  },
+  {
+   "product": "Carrots",
+   "share_at_hour_pct": 0.235,
+   "trend_score": 1.05
+  },
+  {
+   "product": "Cucumber Kirby",
+   "share_at_hour_pct": 0.313,
+   "trend_score": 1.04
+  }
+ ],
+ "21": [
+  {
+   "product": "Organic Kiwi",
+   "share_at_hour_pct": 0.2,
+   "trend_score": 1.29
+  },
+  {
+   "product": "Organic Whole Milk",
+   "share_at_hour_pct": 0.512,
+   "trend_score": 1.2
+  },
+  {
+   "product": "Organic Red Bell Pepper",
+   "share_at_hour_pct": 0.212,
+   "trend_score": 1.2
+  },
+  {
+   "product": "Organic Blueberries",
+   "share_at_hour_pct": 0.368,
+   "trend_score": 1.19
+  },
+  {
+   "product": "Carrots",
+   "share_at_hour_pct": 0.267,
+   "trend_score": 1.19
+  },
+  {
+   "product": "Organic Grape Tomatoes",
+   "share_at_hour_pct": 0.301,
+   "trend_score": 1.16
+  },
+  {
+   "product": "Organic Zucchini",
+   "share_at_hour_pct": 0.374,
+   "trend_score": 1.16
+  },
+  {
+   "product": "Fresh Cauliflower",
+   "share_at_hour_pct": 0.255,
+   "trend_score": 1.15
+  },
+  {
+   "product": "Raspberries",
+   "share_at_hour_pct": 0.204,
+   "trend_score": 1.15
+  },
+  {
+   "product": "Organic Baby Carrots",
+   "share_at_hour_pct": 0.268,
+   "trend_score": 1.13
+  }
+ ],
+ "22": [
+  {
+   "product": "Organic Kiwi",
+   "share_at_hour_pct": 0.205,
+   "trend_score": 1.32
+  },
+  {
+   "product": "Organic Red Bell Pepper",
+   "share_at_hour_pct": 0.228,
+   "trend_score": 1.29
+  },
+  {
+   "product": "Carrots",
+   "share_at_hour_pct": 0.272,
+   "trend_score": 1.21
+  },
+  {
+   "product": "Organic Blueberries",
+   "share_at_hour_pct": 0.364,
+   "trend_score": 1.18
+  },
+  {
+   "product": "Organic Whole Milk",
+   "share_at_hour_pct": 0.501,
+   "trend_score": 1.18
+  },
+  {
+   "product": "Organic Baby Carrots",
+   "share_at_hour_pct": 0.277,
+   "trend_score": 1.17
+  },
+  {
+   "product": "Seedless Red Grapes",
+   "share_at_hour_pct": 0.296,
+   "trend_score": 1.16
+  },
+  {
+   "product": "Fresh Cauliflower",
+   "share_at_hour_pct": 0.254,
+   "trend_score": 1.15
+  },
+  {
+   "product": "Organic Raspberries",
+   "share_at_hour_pct": 0.486,
+   "trend_score": 1.15
+  },
+  {
+   "product": "Organic Blackberries",
+   "share_at_hour_pct": 0.218,
+   "trend_score": 1.14
+  }
+ ],
+ "23": [
+  {
+   "product": "Hass Avocados",
+   "share_at_hour_pct": 0.208,
+   "trend_score": 1.34
+  },
+  {
+   "product": "Organic Kiwi",
+   "share_at_hour_pct": 0.203,
+   "trend_score": 1.31
+  },
+  {
+   "product": "Organic Red Bell Pepper",
+   "share_at_hour_pct": 0.212,
+   "trend_score": 1.2
+  },
+  {
+   "product": "Organic Cilantro",
+   "share_at_hour_pct": 0.255,
+   "trend_score": 1.19
+  },
+  {
+   "product": "Organic Blueberries",
+   "share_at_hour_pct": 0.364,
+   "trend_score": 1.18
+  },
+  {
+   "product": "Organic Blackberries",
+   "share_at_hour_pct": 0.221,
+   "trend_score": 1.16
+  },
+  {
+   "product": "Organic Italian Parsley Bunch",
+   "share_at_hour_pct": 0.215,
+   "trend_score": 1.15
+  },
+  {
+   "product": "Organic Cucumber",
+   "share_at_hour_pct": 0.28,
+   "trend_score": 1.13
+  },
+  {
+   "product": "Organic Red Onion",
+   "share_at_hour_pct": 0.232,
+   "trend_score": 1.12
+  },
+  {
+   "product": "Organic Zucchini",
+   "share_at_hour_pct": 0.359,
+   "trend_score": 1.11
+  }
+ ]
+}

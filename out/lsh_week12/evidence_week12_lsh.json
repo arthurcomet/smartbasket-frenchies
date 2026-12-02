@@ -1,0 +1,25 @@
+{
+  "products": 49688,
+  "all_pairs": 1234423828,
+  "shingles": "words",
+  "minhash": 120,
+  "bands": 30,
+  "rows": 4,
+  "theoretical_threshold": 0.427,
+  "candidate_pairs": 1168236,
+  "candidate_pct_of_all_pairs": 0.09464,
+  "similar_pairs": 153262,
+  "buckets_skipped": 0,
+  "recall_on_sample_pct": 91.2,
+  "sample_products": 3000,
+  "time_s": {
+    "minhash": 0.7,
+    "banding": 28.9,
+    "verification": 9.7
+  },
+  "rules_file": "https://raw.githubusercontent.com/arthurcomet/smartbasket-frenchies/main/out/pcy_week11/rules_full_support_0p01.csv",
+  "top_10_by_lift_substitutes_pct": 60.0,
+  "top_100_by_lift_substitutes_pct": 34.0,
+  "top_1000_by_lift_substitutes_pct": 27.6,
+  "all_rules_substitutes_pct": 0.8
+}

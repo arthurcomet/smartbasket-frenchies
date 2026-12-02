@@ -1,0 +1,122 @@
+{
+  "rules_file": "https://raw.githubusercontent.com/arthurcomet/smartbasket-frenchies/main/out/pcy_week11/rules_full_support_0p01.csv",
+  "test_baskets": 124364,
+  "seed": 42,
+  "lift_thresholds": [
+    1.5,
+    2,
+    3,
+    4
+  ],
+  "substitute_jaccard": 0.5,
+  "substitutes_in_rules": 796,
+  "substitutes_in_top100_by_lift": 32,
+  "results": [
+    {
+      "method": "Best-sellers",
+      "hit@5_%": 5.08,
+      "hit@10_%": 7.38,
+      "recs_that_are_top100_best_sellers_%": 100.0,
+      "baskets_with_a_recommendation_%": 100.0
+    },
+    {
+      "method": "Confidence (week 11)",
+      "hit@5_%": 7.44,
+      "hit@10_%": 10.89,
+      "recs_that_are_top100_best_sellers_%": 83.7,
+      "baskets_with_a_recommendation_%": 96.3
+    },
+    {
+      "method": "Lift (week 11)",
+      "hit@5_%": 3.65,
+      "hit@10_%": 5.41,
+      "recs_that_are_top100_best_sellers_%": 12.1,
+      "baskets_with_a_recommendation_%": 96.3
+    },
+    {
+      "method": "Confidence, lift >= 1.5",
+      "hit@5_%": 7.07,
+      "hit@10_%": 10.35,
+      "recs_that_are_top100_best_sellers_%": 84.4,
+      "baskets_with_a_recommendation_%": 95.3
+    },
+    {
+      "method": "Confidence, lift >= 2",
+      "hit@5_%": 6.78,
+      "hit@10_%": 9.77,
+      "recs_that_are_top100_best_sellers_%": 80.6,
+      "baskets_with_a_recommendation_%": 94.3
+    },
+    {
+      "method": "Confidence, lift >= 3",
+      "hit@5_%": 5.46,
+      "hit@10_%": 7.89,
+      "recs_that_are_top100_best_sellers_%": 64.3,
+      "baskets_with_a_recommendation_%": 93.0
+    },
+    {
+      "method": "Confidence, lift >= 4",
+      "hit@5_%": 4.94,
+      "hit@10_%": 6.85,
+      "recs_that_are_top100_best_sellers_%": 44.8,
+      "baskets_with_a_recommendation_%": 91.3
+    },
+    {
+      "method": "Confidence x log(lift)",
+      "hit@5_%": 6.79,
+      "hit@10_%": 10.18,
+      "recs_that_are_top100_best_sellers_%": 64.6,
+      "baskets_with_a_recommendation_%": 96.3
+    },
+    {
+      "method": "Confidence (week 11) + best-sellers",
+      "hit@5_%": 7.53,
+      "hit@10_%": 11.05,
+      "recs_that_are_top100_best_sellers_%": 84.9,
+      "baskets_with_a_recommendation_%": 100.0
+    },
+    {
+      "method": "Lift (week 11) + best-sellers",
+      "hit@5_%": 3.74,
+      "hit@10_%": 5.57,
+      "recs_that_are_top100_best_sellers_%": 18.7,
+      "baskets_with_a_recommendation_%": 100.0
+    },
+    {
+      "method": "Confidence, lift >= 1.5 + best-sellers",
+      "hit@5_%": 7.19,
+      "hit@10_%": 10.57,
+      "recs_that_are_top100_best_sellers_%": 85.7,
+      "baskets_with_a_recommendation_%": 100.0
+    },
+    {
+      "method": "Confidence, lift >= 2 + best-sellers",
+      "hit@5_%": 6.97,
+      "hit@10_%": 10.07,
+      "recs_that_are_top100_best_sellers_%": 82.5,
+      "baskets_with_a_recommendation_%": 100.0
+    },
+    {
+      "method": "Confidence, lift >= 3 + best-sellers",
+      "hit@5_%": 5.73,
+      "hit@10_%": 8.41,
+      "recs_that_are_top100_best_sellers_%": 69.0,
+      "baskets_with_a_recommendation_%": 100.0
+    },
+    {
+      "method": "Confidence, lift >= 4 + best-sellers",
+      "hit@5_%": 5.35,
+      "hit@10_%": 7.73,
+      "recs_that_are_top100_best_sellers_%": 54.3,
+      "baskets_with_a_recommendation_%": 100.0
+    },
+    {
+      "method": "Confidence x log(lift) + best-sellers",
+      "hit@5_%": 6.88,
+      "hit@10_%": 10.34,
+      "recs_that_are_top100_best_sellers_%": 67.3,
+      "baskets_with_a_recommendation_%": 100.0
+    }
+  ],
+  "chosen_ranking": "Confidence, lift >= 4"
+}

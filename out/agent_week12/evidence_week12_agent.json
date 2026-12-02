@@ -1,0 +1,17 @@
+{
+  "model": "solar-pro4",
+  "ranking": "Confidence x log(lift)",
+  "rules_file": "https://raw.githubusercontent.com/arthurcomet/smartbasket-frenchies/main/out/pcy_week11/rules_full_support_0p01.csv",
+  "similar_source": "MinHash + LSH (notebook 06)",
+  "trends_available": true,
+  "conversations": 7,
+  "answered": 7,
+  "tool_calls_by_tool": {
+    "search_products": 10,
+    "recommend_for_basket": 4,
+    "similar_products": 1,
+    "trending_now": 1
+  },
+  "searches_retried_after_translation": 0,
+  "errors": []
+}

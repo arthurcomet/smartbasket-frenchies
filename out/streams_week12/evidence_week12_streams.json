@@ -1,0 +1,99 @@
+{
+  "stream_lines": 32434489,
+  "distinct_products": 49677,
+  "depth": 4,
+  "exact_counting_KB": 388.1,
+  "cms_error_by_width": [
+    {
+      "width": 1024,
+      "depth": 4,
+      "memory_KB": 16.0,
+      "epsilon_e_over_w": 0.00265,
+      "bound_eps_N": 86099,
+      "mean_overestimate": 13868.0,
+      "max_overestimate": 60495,
+      "within_bound_%": 100.0,
+      "top1000_mean_rel_error_%": 139.68,
+      "all_products_mean_rel_error_%": 69240.6,
+      "seconds": 0.9
+    },
+    {
+      "width": 4096,
+      "depth": 4,
+      "memory_KB": 64.0,
+      "epsilon_e_over_w": 0.00066,
+      "bound_eps_N": 21524,
+      "mean_overestimate": 1736.2,
+      "max_overestimate": 22062,
+      "within_bound_%": 100.0,
+      "top1000_mean_rel_error_%": 16.956,
+      "all_products_mean_rel_error_%": 8645.5,
+      "seconds": 0.9
+    },
+    {
+      "width": 16384,
+      "depth": 4,
+      "memory_KB": 256.0,
+      "epsilon_e_over_w": 0.00017,
+      "bound_eps_N": 5381,
+      "mean_overestimate": 113.5,
+      "max_overestimate": 3756,
+      "within_bound_%": 100.0,
+      "top1000_mean_rel_error_%": 1.083,
+      "all_products_mean_rel_error_%": 571.8,
+      "seconds": 1.0
+    },
+    {
+      "width": 65536,
+      "depth": 4,
+      "memory_KB": 1024.0,
+      "epsilon_e_over_w": 4e-05,
+      "bound_eps_N": 1345,
+      "mean_overestimate": 0.0,
+      "max_overestimate": 183,
+      "within_bound_%": 100.0,
+      "top1000_mean_rel_error_%": 0.0,
+      "all_products_mean_rel_error_%": 0.1,
+      "seconds": 1.3
+    }
+  ],
+  "trend_sketches": {
+    "count": 25,
+    "width": 16384,
+    "total_KB": 6400.0,
+    "seconds": 4.2
+  },
+  "trending_top10_agreement_with_exact_pct": 98.8,
+  "pairs": {
+    "occurrences": 238428378,
+    "seconds": 44.7,
+    "exact_MB_estimate": 247,
+    "by_width": [
+      {
+        "width": 262144,
+        "memory_MB": 4.0,
+        "frequent_pairs_checked": 56809,
+        "mean_rel_error_%": 101.82,
+        "pairs_within_1%_%": 0.0,
+        "never_under": true
+      },
+      {
+        "width": 1048576,
+        "memory_MB": 16.0,
+        "frequent_pairs_checked": 56809,
+        "mean_rel_error_%": 18.98,
+        "pairs_within_1%_%": 0.5,
+        "never_under": true
+      },
+      {
+        "width": 4194304,
+        "memory_MB": 64.0,
+        "frequent_pairs_checked": 56809,
+        "mean_rel_error_%": 2.95,
+        "pairs_within_1%_%": 16.1,
+        "never_under": true
+      }
+    ]
+  },
+  "min_share_at_hour": 0.002
+}

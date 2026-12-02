@@ -1,0 +1,689 @@
+[
+  {
+    "user": "I'm making guacamole, I already have avocados and limes. What else should I buy?",
+    "tool_calls": [
+      {
+        "tool": "search_products",
+        "arguments": {
+          "query": "avocados"
+        },
+        "result": {
+          "query": "avocados",
+          "matches": [
+            {
+              "product": "Organic Avocado",
+              "similarity": 1.0,
+              "baskets": 176815
+            },
+            {
+              "product": "Avocado",
+              "similarity": 1.0,
+              "baskets": 4354
+            },
+            {
+              "product": "Organic Avocados",
+              "similarity": 1.0,
+              "baskets": 3276
+            },
+            {
+              "product": "Organic Hass Avocado",
+              "similarity": 0.5,
+              "baskets": 213584
+            },
+            {
+              "product": "Hass Avocados",
+              "similarity": 0.5,
+              "baskets": 50221
+            },
+            {
+              "product": "Small Hass Avocado",
+              "similarity": 0.5,
+              "baskets": 49021
+            }
+          ]
+        }
+      },
+      {
+        "tool": "search_products",
+        "arguments": {
+          "query": "limes"
+        },
+        "result": {
+          "query": "limes",
+          "matches": [
+            {
+              "product": "Limes",
+              "similarity": 1.0,
+              "baskets": 140627
+            },
+            {
+              "product": "Lime",
+              "similarity": 1.0,
+              "baskets": 10576
+            },
+            {
+              "product": "Organic Biologique Limes",
+              "similarity": 0.5,
+              "baskets": 4464
+            },
+            {
+              "product": "Key Limes",
+              "similarity": 0.5,
+              "baskets": 3361
+            },
+            {
+              "product": "Perrier Lime",
+              "similarity": 0.5,
+              "baskets": 2163
+            },
+            {
+              "product": "Lime Sparkling Water",
+              "similarity": 0.33,
+              "baskets": 46546
+            }
+          ]
+        }
+      },
+      {
+        "tool": "recommend_for_basket",
+        "arguments": {
+          "products": [
+            "Organic Avocado",
+            "Limes"
+          ],
+          "k": 5
+        },
+        "result": {
+          "basket": [
+            "Organic Avocado",
+            "Limes"
+          ],
+          "not_found": [],
+          "ranking": "Confidence x log(lift)",
+          "recommendations": [
+            {
+              "product": "Large Lemon",
+              "because_you_have": "Limes",
+              "confidence": 0.195,
+              "lift": 4.1,
+              "explanation": "19% of the baskets with Limes also contain Large Lemon, 4.1 times more than an average basket."
+            },
+            {
+              "product": "Organic Cilantro",
+              "because_you_have": "Limes",
+              "confidence": 0.125,
+              "lift": 5.78,
+              "explanation": "12% of the baskets with Limes also contain Organic Cilantro, 5.8 times more than an average basket."
+            },
+            {
+              "product": "Banana",
+              "because_you_have": "Organic Avocado",
+              "confidence": 0.302,
+              "lift": 2.05,
+              "explanation": "30% of the baskets with Organic Avocado also contain Banana, 2.1 times more than an average basket."
+            },
+            {
+              "product": "Bunched Cilantro",
+              "because_you_have": "Limes",
+              "confidence": 0.089,
+              "lift": 6.27,
+              "explanation": "9% of the baskets with Limes also contain Bunched Cilantro, 6.3 times more than an average basket."
+            },
+            {
+              "product": "Organic Baby Spinach",
+              "because_you_have": "Organic Avocado",
+              "confidence": 0.175,
+              "lift": 2.32,
+              "explanation": "17% of the baskets with Organic Avocado also contain Organic Baby Spinach, 2.3 times more than an average basket."
+            }
+          ],
+          "note": ""
+        }
+      }
+    ],
+    "answer": "For guacamole, I'd recommend:\n\n- **Organic Cilantro** — 12% of baskets with Limes also have it (lift 5.8×), perfect for guacamole.\n- **Bunched Cilantro** — 9% with Limes (lift 6.3×), another cilantro option.\n- **Large Lemon** — 19% with Limes (lift 4.1×), adds extra citrus brightness.\n\nCilantro is the classic guacamole herb, so grab either Organic or Bunched Cilantro. A lemon can boost the lime flavor too."
+  },
+  {
+    "user": "Pasta night: I have spaghetti and marinara sauce in my cart.",
+    "tool_calls": [
+      {
+        "tool": "search_products",
+        "arguments": {
+          "query": "spaghetti"
+        },
+        "result": {
+          "query": "spaghetti",
+          "matches": [
+            {
+              "product": "Spaghetti",
+              "similarity": 1.0,
+              "baskets": 15813
+            },
+            {
+              "product": "Organic Spaghetti",
+              "similarity": 1.0,
+              "baskets": 2280
+            },
+            {
+              "product": "Organic Spaghetti Squash",
+              "similarity": 0.5,
+              "baskets": 13637
+            },
+            {
+              "product": "Spaghetti Pasta",
+              "similarity": 0.5,
+              "baskets": 7969
+            },
+            {
+              "product": "Organic Spaghetti Pasta",
+              "similarity": 0.5,
+              "baskets": 6310
+            },
+            {
+              "product": "Spaghetti Squash",
+              "similarity": 0.5,
+              "baskets": 3177
+            }
+          ]
+        }
+      },
+      {
+        "tool": "search_products",
+        "arguments": {
+          "query": "marinara sauce"
+        },
+        "result": {
+          "query": "marinara sauce",
+          "matches": [
+            {
+              "product": "Marinara Sauce",
+              "similarity": 1.0,
+              "baskets": 19998
+            },
+            {
+              "product": "Marinara Pasta Sauce",
+              "similarity": 0.67,
+              "baskets": 11066
+            },
+            {
+              "product": "Organic Marinara Pasta Sauce",
+              "similarity": 0.67,
+              "baskets": 6436
+            },
+            {
+              "product": "All Natural Marinara Sauce",
+              "similarity": 0.5,
+              "baskets": 8548
+            },
+            {
+              "product": "Tomato Basil Marinara Sauce",
+              "similarity": 0.5,
+              "baskets": 3590
+            },
+            {
+              "product": "All Natural Marinara Pasta Sauce",
+              "similarity": 0.4,
+              "baskets": 4202
+            }
+          ]
+        }
+      },
+      {
+        "tool": "recommend_for_basket",
+        "arguments": {
+          "products": [
+            "Spaghetti",
+            "Marinara Sauce"
+          ],
+          "k": 5
+        },
+        "result": {
+          "basket": [
+            "Spaghetti",
+            "Marinara Sauce"
+          ],
+          "not_found": [],
+          "ranking": "Confidence x log(lift)",
+          "recommendations": [
+            {
+              "product": "Banana",
+              "because_you_have": "Spaghetti",
+              "confidence": 0.268,
+              "lift": 1.82,
+              "explanation": "27% of the baskets with Spaghetti also contain Banana, 1.8 times more than an average basket."
+            },
+            {
+              "product": "Penne Rigate",
+              "because_you_have": "Spaghetti",
+              "confidence": 0.05,
+              "lift": 17.5,
+              "explanation": "5% of the baskets with Spaghetti also contain Penne Rigate, 17.5 times more than an average basket."
+            },
+            {
+              "product": "Organic Strawberries",
+              "because_you_have": "Marinara Sauce",
+              "confidence": 0.17,
+              "lift": 2.07,
+              "explanation": "17% of the baskets with Marinara Sauce also contain Organic Strawberries, 2.1 times more than an average basket."
+            },
+            {
+              "product": "Grated Parmesan",
+              "because_you_have": "Marinara Sauce",
+              "confidence": 0.07,
+              "lift": 4.95,
+              "explanation": "7% of the baskets with Marinara Sauce also contain Grated Parmesan, 5.0 times more than an average basket."
+            },
+            {
+              "product": "Organic Tomato Basil Pasta Sauce",
+              "because_you_have": "Spaghetti",
+              "confidence": 0.049,
+              "lift": 9.44,
+              "explanation": "5% of the baskets with Spaghetti also contain Organic Tomato Basil Pasta Sauce, 9.4 times more than an average basket."
+            }
+          ],
+          "note": ""
+        }
+      }
+    ],
+    "answer": "Here are some great additions for your pasta night:\n\n- **Grated Parmesan** — 7% of baskets with Marinara Sauce also have it (5× more likely). A classic topping for your spaghetti.\n- **Penne Rigate** — 5% of baskets with Spaghetti also have it (17.5× more likely). A nice pasta variety to keep on hand.\n- **Organic Strawberries** — 17% of baskets with Marinara Sauce also have them (2.1× more likely). A fresh dessert after your pasta.\n- **Banana** — 27% of baskets with Spaghetti also have it (1.8× more likely). A simple snack or dessert option.\n- **Organic Tomato Basil Pasta Sauce** — 5% of baskets with Spaghetti also have it (9.4× more likely). A flavorful alternative sauce."
+  },
+  {
+    "user": "Tacos tonight with ground beef and taco seasoning, what am I missing?",
+    "tool_calls": [
+      {
+        "tool": "search_products",
+        "arguments": {
+          "query": "ground beef"
+        },
+        "result": {
+          "query": "ground beef",
+          "matches": [
+            {
+              "product": "93% Ground Beef",
+              "similarity": 0.67,
+              "baskets": 7630
+            },
+            {
+              "product": "Organic 90% Ground Beef",
+              "similarity": 0.67,
+              "baskets": 3341
+            },
+            {
+              "product": "85% Lean Ground Beef",
+              "similarity": 0.5,
+              "baskets": 12123
+            },
+            {
+              "product": "90% Lean Ground Beef",
+              "similarity": 0.5,
+              "baskets": 6784
+            },
+            {
+              "product": "80% Lean Ground Beef",
+              "similarity": 0.5,
+              "baskets": 4861
+            },
+            {
+              "product": "Grass Fed Ground Beef",
+              "similarity": 0.5,
+              "baskets": 4721
+            }
+          ]
+        }
+      },
+      {
+        "tool": "search_products",
+        "arguments": {
+          "query": "taco seasoning"
+        },
+        "result": {
+          "query": "taco seasoning",
+          "matches": [
+            {
+              "product": "Taco Seasoning",
+              "similarity": 1.0,
+              "baskets": 8992
+            },
+            {
+              "product": "Organic Spicy Taco Seasoning",
+              "similarity": 0.67,
+              "baskets": 3573
+            },
+            {
+              "product": "Taco Seasoning Mix",
+              "similarity": 0.67,
+              "baskets": 1779
+            },
+            {
+              "product": "Organic Southwest Taco Seasoning",
+              "similarity": 0.67,
+              "baskets": 1686
+            },
+            {
+              "product": "Original Taco Seasoning Mix",
+              "similarity": 0.5,
+              "baskets": 3718
+            },
+            {
+              "product": "Taco Seasoning Mix Original",
+              "similarity": 0.5,
+              "baskets": 2414
+            }
+          ]
+        }
+      },
+      {
+        "tool": "recommend_for_basket",
+        "arguments": {
+          "products": [
+            "85% Lean Ground Beef",
+            "Taco Seasoning"
+          ],
+          "k": 5
+        },
+        "result": {
+          "basket": [
+            "85% Lean Ground Beef",
+            "Taco Seasoning"
+          ],
+          "not_found": [],
+          "ranking": "Confidence x log(lift)",
+          "recommendations": [
+            {
+              "product": "Boneless Skinless Chicken Breasts",
+              "because_you_have": "85% Lean Ground Beef",
+              "confidence": 0.121,
+              "lift": 7.76,
+              "explanation": "12% of the baskets with 85% Lean Ground Beef also contain Boneless Skinless Chicken Breasts, 7.8 times more than an average basket."
+            },
+            {
+              "product": "Organic Avocado",
+              "because_you_have": "Taco Seasoning",
+              "confidence": 0.166,
+              "lift": 3.02,
+              "explanation": "17% of the baskets with Taco Seasoning also contain Organic Avocado, 3.0 times more than an average basket."
+            },
+            {
+              "product": "Ground Turkey Breast",
+              "because_you_have": "Taco Seasoning",
+              "confidence": 0.08,
+              "lift": 9.66,
+              "explanation": "8% of the baskets with Taco Seasoning also contain Ground Turkey Breast, 9.7 times more than an average basket."
+            },
+            {
+              "product": "Banana",
+              "because_you_have": "85% Lean Ground Beef",
+              "confidence": 0.27,
+              "lift": 1.84,
+              "explanation": "27% of the baskets with 85% Lean Ground Beef also contain Banana, 1.8 times more than an average basket."
+            },
+            {
+              "product": "Organic Whole Milk",
+              "because_you_have": "85% Lean Ground Beef",
+              "confidence": 0.136,
+              "lift": 3.16,
+              "explanation": "14% of the baskets with 85% Lean Ground Beef also contain Organic Whole Milk, 3.2 times more than an average basket."
+            }
+          ],
+          "note": ""
+        }
+      }
+    ],
+    "answer": "Here’s what you’re likely missing for tacos tonight:\n\n- **Organic Avocado** — 17% of taco-seasoning baskets also have it (3× more than average). Perfect for guacamole or topping.\n- **Boneless Skinless Chicken Breasts** — 12% of ground-beef baskets also have it (7.8× lift). A common second protein for taco night.\n- **Ground Turkey Breast** — 8% of taco-seasoning baskets also have it (9.7× lift). A lean alternative if you want variety.\n- **Organic Whole Milk** — 14% of ground-beef baskets also have it (3.2× lift). Good for a creamy drink or side.\n- **Banana** — 27% of ground-beef baskets also have it (1.8× lift). A simple dessert or snack after dinner.\n\nWant me to find alternatives for any of these, or check what’s trending for tonight?"
+  },
+  {
+    "user": "J'ai des oeufs et du pain dans mon panier, tu me conseilles quoi ?",
+    "tool_calls": [
+      {
+        "tool": "search_products",
+        "arguments": {
+          "query": "eggs"
+        },
+        "result": {
+          "query": "eggs",
+          "matches": [
+            {
+              "product": "Organic Eggs Large",
+              "similarity": 1.0,
+              "baskets": 3860
+            },
+            {
+              "product": "Large Eggs",
+              "similarity": 1.0,
+              "baskets": 2745
+            },
+            {
+              "product": "Large Alfresco Eggs",
+              "similarity": 0.5,
+              "baskets": 40376
+            },
+            {
+              "product": "Organic Egg Whites",
+              "similarity": 0.5,
+              "baskets": 19400
+            },
+            {
+              "product": "Organic Large Brown Eggs",
+              "similarity": 0.5,
+              "baskets": 14255
+            },
+            {
+              "product": "Large Brown Eggs",
+              "similarity": 0.5,
+              "baskets": 11655
+            }
+          ]
+        }
+      },
+      {
+        "tool": "search_products",
+        "arguments": {
+          "query": "bread"
+        },
+        "result": {
+          "query": "bread",
+          "matches": [
+            {
+              "product": "Sourdough Bread",
+              "similarity": 0.5,
+              "baskets": 16318
+            },
+            {
+              "product": "Challah Bread",
+              "similarity": 0.5,
+              "baskets": 4634
+            },
+            {
+              "product": "Organic Multigrain Bread",
+              "similarity": 0.5,
+              "baskets": 3082
+            },
+            {
+              "product": "Olive Bread",
+              "similarity": 0.5,
+              "baskets": 2914
+            },
+            {
+              "product": "Garlic Bread",
+              "similarity": 0.5,
+              "baskets": 2128
+            },
+            {
+              "product": "Bread Crumbs",
+              "similarity": 0.5,
+              "baskets": 2030
+            }
+          ]
+        }
+      },
+      {
+        "tool": "recommend_for_basket",
+        "arguments": {
+          "products": [
+            "Organic Eggs Large",
+            "Sourdough Bread"
+          ]
+        },
+        "result": {
+          "basket": [
+            "Organic Eggs Large",
+            "Sourdough Bread"
+          ],
+          "not_found": [],
+          "ranking": "Confidence x log(lift)",
+          "recommendations": [
+            {
+              "product": "Organic Raspberries",
+              "because_you_have": "Organic Eggs Large",
+              "confidence": 0.137,
+              "lift": 3.21,
+              "explanation": "14% of the baskets with Organic Eggs Large also contain Organic Raspberries, 3.2 times more than an average basket."
+            },
+            {
+              "product": "Organic Hass Avocado",
+              "because_you_have": "Organic Eggs Large",
+              "confidence": 0.165,
+              "lift": 2.48,
+              "explanation": "17% of the baskets with Organic Eggs Large also contain Organic Hass Avocado, 2.5 times more than an average basket."
+            },
+            {
+              "product": "Bag of Organic Bananas",
+              "because_you_have": "Organic Eggs Large",
+              "confidence": 0.222,
+              "lift": 1.88,
+              "explanation": "22% of the baskets with Organic Eggs Large also contain Bag of Organic Bananas, 1.9 times more than an average basket."
+            },
+            {
+              "product": "Organic Lemon",
+              "because_you_have": "Organic Eggs Large",
+              "confidence": 0.089,
+              "lift": 3.25,
+              "explanation": "9% of the baskets with Organic Eggs Large also contain Organic Lemon, 3.2 times more than an average basket."
+            },
+            {
+              "product": "Organic Strawberries",
+              "because_you_have": "Organic Eggs Large",
+              "confidence": 0.158,
+              "lift": 1.92,
+              "explanation": "16% of the baskets with Organic Eggs Large also contain Organic Strawberries, 1.9 times more than an average basket."
+            }
+          ],
+          "note": ""
+        }
+      }
+    ],
+    "answer": "Avec des œufs et du pain, voici mes conseils :\n\n- **Fraises bio** — 14 % des paniers avec des œufs les contiennent aussi (lift 3,2).\n- **Avocat hass bio** — 17 % des paniers avec œufs, lift 2,5.\n- **Bananes bio** — 22 % des paniers avec œufs, lift 1,9.\n- **Citron bio** — 9 % des paniers avec œufs, lift 3,2.\n- **Fraises bio** — 16 % des paniers avec œufs, lift 1,9.\n\nCes produits complètent bien un petit-déjeuner ou un brunch œufs + pain."
+  },
+  {
+    "user": "My store has no more Almond Milk Strawberry Yogurt, what can I take instead?",
+    "tool_calls": [
+      {
+        "tool": "similar_products",
+        "arguments": {
+          "product": "Almond Milk Strawberry Yogurt",
+          "k": 5
+        },
+        "result": {
+          "product": "Almond Milk Strawberry Yogurt",
+          "source": "MinHash + LSH (notebook 06)",
+          "similar": [
+            {
+              "product": "Plain Almond Milk Yogurt",
+              "similarity": 0.6
+            },
+            {
+              "product": "Almond Milk Blueberry Yogurt",
+              "similarity": 0.6
+            },
+            {
+              "product": "Almond Milk Vanilla Yogurt",
+              "similarity": 0.6
+            },
+            {
+              "product": "Almond Milk Peach Yogurt",
+              "similarity": 0.6
+            },
+            {
+              "product": "Yogurt Almond Milk Coconut",
+              "similarity": 0.6
+            }
+          ],
+          "note": ""
+        }
+      }
+    ],
+    "answer": "Here are some alternatives to Almond Milk Strawberry Yogurt:\n\n- **Plain Almond Milk Yogurt** (similarity 0.6) — same base, no fruit flavor\n- **Almond Milk Blueberry Yogurt** (0.6) — another fruit flavor\n- **Almond Milk Vanilla Yogurt** (0.6) — a classic vanilla option\n- **Almond Milk Peach Yogurt** (0.6) — a different fruity choice\n- **Yogurt Almond Milk Coconut** (0.6) — coconut-flavored almond yogurt\n\nAll are almond milk yogurts, so they should work as a replacement. Pick the flavor you prefer!"
+  },
+  {
+    "user": "What do people buy more than usual in the morning?",
+    "tool_calls": [
+      {
+        "tool": "trending_now",
+        "arguments": {
+          "hour": 8,
+          "k": 5
+        },
+        "result": {
+          "hour": 8,
+          "trending": [
+            {
+              "product": "Organic Half & Half",
+              "share_at_hour_pct": 0.297,
+              "trend_score": 1.25
+            },
+            {
+              "product": "Half & Half",
+              "share_at_hour_pct": 0.256,
+              "trend_score": 1.2
+            },
+            {
+              "product": "Organic Whole Milk",
+              "share_at_hour_pct": 0.508,
+              "trend_score": 1.2
+            },
+            {
+              "product": "Raspberries",
+              "share_at_hour_pct": 0.211,
+              "trend_score": 1.19
+            },
+            {
+              "product": "Organic Raspberries",
+              "share_at_hour_pct": 0.494,
+              "trend_score": 1.17
+            }
+          ],
+          "explanation": "trend_score = share of this product among the lines at this hour / its share over the whole week; 2.0 means bought twice as often as usual at this hour."
+        }
+      }
+    ],
+    "answer": "In the morning (8 AM), these products are bought more than usual:\n\n- **Organic Whole Milk** — trend score 1.20 (50.8% of morning orders)\n- **Organic Raspberries** — trend score 1.17 (49.4% of morning orders)\n- **Organic Half & Half** — trend score 1.25 (29.7% of morning orders)\n- **Half & Half** — trend score 1.20 (25.6% of morning orders)\n- **Raspberries** — trend score 1.19 (21.1% of morning orders)\n\nA trend score above 1.0 means the product is bought more often at this hour than its weekly average. Milk and berries are clearly morning favorites."
+  },
+  {
+    "user": "I need a phone charger and a new laptop.",
+    "tool_calls": [
+      {
+        "tool": "search_products",
+        "arguments": {
+          "query": "phone charger"
+        },
+        "result": {
+          "query": "phone charger",
+          "matches": [],
+          "note": "No product matches. Product names are in English: if the query is in another language, translate it to English and call search_products again. Otherwise the product is not in our data."
+        }
+      },
+      {
+        "tool": "search_products",
+        "arguments": {
+          "query": "laptop"
+        },
+        "result": {
+          "query": "laptop",
+          "matches": [],
+          "note": "No product matches. Product names are in English: if the query is in another language, translate it to English and call search_products again. Otherwise the product is not in our data."
+        }
+      }
+    ],
+    "answer": "I searched for \"phone charger\" and \"laptop\" but neither product is available in our grocery data. Our store focuses on food and household items, not electronics. I'm sorry I can't help with these items."
+  }
+]

@@ -1,0 +1,4 @@
+width,memory_MB,frequent_pairs_checked,mean_rel_error_%,pairs_within_1%_%,never_under
+262144,4.0,56809,101.82,0.0,True
+1048576,16.0,56809,18.98,0.5,True
+4194304,64.0,56809,2.95,16.1,True
