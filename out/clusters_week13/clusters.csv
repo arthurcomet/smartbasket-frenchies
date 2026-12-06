@@ -1,0 +1,5 @@
+cluster,name,users,users_%,items_per_user,over_bought_aisles,biggest_aisles
+1,fresh herbs / fresh vegetables,75115,36.4,160.2,fresh herbs x1.9 (2.3 %); fresh vegetables x1.8 (18.7 %); canned jarred vegetables x1.5 (1.3 %),fresh vegetables; fresh fruits; packaged vegetables fruits
+0,baby food formula / frozen breakfast,73322,35.6,220.6,baby food formula x1.5 (1.7 %); frozen breakfast x1.4 (1.0 %); breakfast bakery x1.3 (1.0 %),fresh fruits; fresh vegetables; yogurt
+3,soft drinks / energy sports drinks,40659,19.7,76.9,soft drinks x4.1 (4.5 %); energy sports drinks x4.0 (1.3 %); cleaning products x3.3 (1.2 %),water seltzer sparkling water; soft drinks; fresh fruits
+2,packaged produce / popcorn jerky,17113,8.3,64.5,packaged produce x20.1 (17.1 %); popcorn jerky x2.2 (1.1 %); nuts seeds dried fruit x2.1 (2.0 %),fresh fruits; packaged produce; packaged vegetables fruits

@@ -1,0 +1,11 @@
+method,hit@5_%,hit@10_%,recs_that_are_top100_best_sellers_%
+Best-sellers,5.08,7.38,100.0
+Best-sellers of the shopper type (history),5.73,8.53,95.6
+Confidence x log(lift) (week 12),6.79,10.18,64.6
+"Personalised, alpha=0.5 (history)",6.78,10.28,63.8
+"Personalised, alpha=1.0 (history)",6.49,9.97,62.9
+"Personalised, alpha=0.5 (basket only)",6.5,9.97,62.2
+"Personalised, alpha=1.0 (basket only)",5.87,9.22,60.4
+Week 12 + best-sellers,6.88,10.34,67.3
+Personalised alpha=1 (history) + type best-sellers,6.64,10.25,65.3
+Personalised alpha=1 (basket only) + type best-sellers,6.0,9.42,62.9

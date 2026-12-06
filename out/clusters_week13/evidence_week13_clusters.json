@@ -1,0 +1,227 @@
+{
+  "users": 206209,
+  "aisles": 134,
+  "k": 4,
+  "k_selection": [
+    {
+      "k": 2,
+      "inertia": 23004.58984375,
+      "iterations": 13,
+      "silhouette": 0.09473422730209709,
+      "seconds": 2.2
+    },
+    {
+      "k": 3,
+      "inertia": 22424.4453125,
+      "iterations": 33,
+      "silhouette": 0.024940517512863587,
+      "seconds": 3.2
+    },
+    {
+      "k": 4,
+      "inertia": 21850.37890625,
+      "iterations": 23,
+      "silhouette": 0.028712783218794346,
+      "seconds": 3.2
+    },
+    {
+      "k": 5,
+      "inertia": 21519.0234375,
+      "iterations": 79,
+      "silhouette": 0.023167264388179926,
+      "seconds": 9.6
+    },
+    {
+      "k": 6,
+      "inertia": 21240.818359375,
+      "iterations": 35,
+      "silhouette": 0.024973390964315202,
+      "seconds": 3.1
+    },
+    {
+      "k": 7,
+      "inertia": 21021.53125,
+      "iterations": 26,
+      "silhouette": 0.013136323088177004,
+      "seconds": 2.9
+    },
+    {
+      "k": 8,
+      "inertia": 20850.90625,
+      "iterations": 92,
+      "silhouette": 0.015094604986368818,
+      "seconds": 6.7
+    },
+    {
+      "k": 9,
+      "inertia": 20698.533203125,
+      "iterations": 75,
+      "silhouette": 0.012094378097283436,
+      "seconds": 6.3
+    },
+    {
+      "k": 10,
+      "inertia": 20545.0859375,
+      "iterations": 67,
+      "silhouette": 0.013272283521268254,
+      "seconds": 4.9
+    },
+    {
+      "k": 11,
+      "inertia": 20425.857421875,
+      "iterations": 74,
+      "silhouette": 0.014417258588687375,
+      "seconds": 7.7
+    },
+    {
+      "k": 12,
+      "inertia": 20327.5078125,
+      "iterations": 68,
+      "silhouette": 0.014864916311422218,
+      "seconds": 5.2
+    }
+  ],
+  "kmeans_check_vs_sklearn": {
+    "ours": 21850.294921875,
+    "sklearn": 21850.294921875
+  },
+  "kmeans_seconds_all_users": 39.2,
+  "inertia": 112749.4140625,
+  "clusters": [
+    {
+      "cluster": 1,
+      "name": "fresh herbs / fresh vegetables",
+      "users": 75115,
+      "users_%": 36.4,
+      "items_per_user": 160.2,
+      "over_bought_aisles": "fresh herbs x1.9 (2.3 %); fresh vegetables x1.8 (18.7 %); canned jarred vegetables x1.5 (1.3 %)",
+      "biggest_aisles": "fresh vegetables; fresh fruits; packaged vegetables fruits"
+    },
+    {
+      "cluster": 0,
+      "name": "baby food formula / frozen breakfast",
+      "users": 73322,
+      "users_%": 35.6,
+      "items_per_user": 220.6,
+      "over_bought_aisles": "baby food formula x1.5 (1.7 %); frozen breakfast x1.4 (1.0 %); breakfast bakery x1.3 (1.0 %)",
+      "biggest_aisles": "fresh fruits; fresh vegetables; yogurt"
+    },
+    {
+      "cluster": 3,
+      "name": "soft drinks / energy sports drinks",
+      "users": 40659,
+      "users_%": 19.7,
+      "items_per_user": 76.9,
+      "over_bought_aisles": "soft drinks x4.1 (4.5 %); energy sports drinks x4.0 (1.3 %); cleaning products x3.3 (1.2 %)",
+      "biggest_aisles": "water seltzer sparkling water; soft drinks; fresh fruits"
+    },
+    {
+      "cluster": 2,
+      "name": "packaged produce / popcorn jerky",
+      "users": 17113,
+      "users_%": 8.3,
+      "items_per_user": 64.5,
+      "over_bought_aisles": "packaged produce x20.1 (17.1 %); popcorn jerky x2.2 (1.1 %); nuts seeds dried fruit x2.1 (2.0 %)",
+      "biggest_aisles": "fresh fruits; packaged produce; packaged vegetables fruits"
+    }
+  ],
+  "test_baskets": 124364,
+  "seed": 42,
+  "basket_only_type_agrees_with_history_%": 52.9,
+  "results": [
+    {
+      "method": "Best-sellers",
+      "hit@5_%": 5.08,
+      "hit@10_%": 7.38,
+      "recs_that_are_top100_best_sellers_%": 100.0
+    },
+    {
+      "method": "Best-sellers of the shopper type (history)",
+      "hit@5_%": 5.73,
+      "hit@10_%": 8.53,
+      "recs_that_are_top100_best_sellers_%": 95.6
+    },
+    {
+      "method": "Confidence x log(lift) (week 12)",
+      "hit@5_%": 6.79,
+      "hit@10_%": 10.18,
+      "recs_that_are_top100_best_sellers_%": 64.6
+    },
+    {
+      "method": "Personalised, alpha=0.5 (history)",
+      "hit@5_%": 6.78,
+      "hit@10_%": 10.28,
+      "recs_that_are_top100_best_sellers_%": 63.8
+    },
+    {
+      "method": "Personalised, alpha=1.0 (history)",
+      "hit@5_%": 6.49,
+      "hit@10_%": 9.97,
+      "recs_that_are_top100_best_sellers_%": 62.9
+    },
+    {
+      "method": "Personalised, alpha=0.5 (basket only)",
+      "hit@5_%": 6.5,
+      "hit@10_%": 9.97,
+      "recs_that_are_top100_best_sellers_%": 62.2
+    },
+    {
+      "method": "Personalised, alpha=1.0 (basket only)",
+      "hit@5_%": 5.87,
+      "hit@10_%": 9.22,
+      "recs_that_are_top100_best_sellers_%": 60.4
+    },
+    {
+      "method": "Week 12 + best-sellers",
+      "hit@5_%": 6.88,
+      "hit@10_%": 10.34,
+      "recs_that_are_top100_best_sellers_%": 67.3
+    },
+    {
+      "method": "Personalised alpha=1 (history) + type best-sellers",
+      "hit@5_%": 6.64,
+      "hit@10_%": 10.25,
+      "recs_that_are_top100_best_sellers_%": 65.3
+    },
+    {
+      "method": "Personalised alpha=1 (basket only) + type best-sellers",
+      "hit@5_%": 6.0,
+      "hit@10_%": 9.42,
+      "recs_that_are_top100_best_sellers_%": 62.9
+    }
+  ],
+  "per_cluster": [
+    {
+      "cluster": 0,
+      "name": "baby food formula / frozen breakfast",
+      "test_baskets": 45706,
+      "week12_hit@10_%": 8.51,
+      "personalised_hit@10_%": 8.59,
+      "gain_points": 0.08
+    },
+    {
+      "cluster": 1,
+      "name": "fresh herbs / fresh vegetables",
+      "test_baskets": 46651,
+      "week12_hit@10_%": 11.22,
+      "personalised_hit@10_%": 10.88,
+      "gain_points": -0.34
+    },
+    {
+      "cluster": 2,
+      "name": "packaged produce / popcorn jerky",
+      "test_baskets": 9262,
+      "week12_hit@10_%": 18.92,
+      "personalised_hit@10_%": 17.74,
+      "gain_points": -1.18
+    },
+    {
+      "cluster": 3,
+      "name": "soft drinks / energy sports drinks",
+      "test_baskets": 22745,
+      "week12_hit@10_%": 7.86,
+      "personalised_hit@10_%": 7.74,
+      "gain_points": -0.12
+    }
+  ]
+}

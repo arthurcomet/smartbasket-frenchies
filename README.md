@@ -7,7 +7,7 @@ The user describes a basket in plain language; the agent calls our tools, which 
 
 | Course condition | How it is met |
 |---|---|
-| Big-data methods from the course | Frequent itemsets: A-Priori and PCY (MMDS ch. 6) on all 3.2 M orders · MinHash/LSH on product names (ch. 3) · Count-Min Sketch on the order stream (ch. 4) |
+| Big-data methods from the course | Frequent itemsets: A-Priori and PCY (MMDS ch. 6) on all 3.2 M orders · MinHash/LSH on product names (ch. 3) · Count-Min Sketch on the order stream (ch. 4) · k-means shopper types (ch. 7) |
 | LLM agent | Solar calls our Python functions as tools (`search_products`, `recommend_for_basket`, `similar_products`, `trending_now`) |
 | Model | Upstage Solar |
 
@@ -15,7 +15,7 @@ The user describes a basket in plain language; the agent calls our tools, which 
 
 | You are looking for… | Go to |
 |---|---|
-| What we did each week | [`reports/`](reports/) — [week 10](reports/week10.md), [week 11](reports/week11.md), [week 12](reports/week12.md) |
+| What we did each week | [`reports/`](reports/) — [week 10](reports/week10.md), [week 11](reports/week11.md), [week 12](reports/week12.md), [week 13](reports/week13.md) |
 | A-Priori on the full dataset, 5 supports, 3 repeats | [Notebook 02 report](reports/apriori_20261118.md) and [`out/apriori_20261118/`](out/apriori_20261118/) |
 | Team guide, weekly tasks, AI prompt (French) | [`docs/`](docs/) |
 
@@ -34,6 +34,7 @@ Run them in order in Google Colab: *File → Open notebook → GitHub* → `arth
 | [`07_streams.ipynb`](notebooks/07_streams.ipynb) | Orders replayed as a stream: Count-Min Sketch on products and pairs, trending products by hour | 12 |
 | [`08_ranking.ipynb`](notebooks/08_ranking.ipynb) | New rule rankings (lift thresholds, confidence × log(lift)) vs best-sellers | 12 |
 | [`09_agent_v2.ipynb`](notebooks/09_agent_v2.ipynb) | Solar agent with four tools built on rules, LSH and the stream sketch | 12 |
+| [`10_clustering.ipynb`](notebooks/10_clustering.ipynb) | k-means on 206k users × 134 aisles: shopper types, personalised ranking vs week 12 | 13 |
 
 ## Repository
 
