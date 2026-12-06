@@ -1,0 +1,5 @@
+method,naive,naive_value,ours_value,unit,quality,ours_as_%_of_naive
+PCY (ch. 6),A-Priori counts every pair of frequent items,20568480.0,134431.0,pairs counted in pass 2,"exactly the same 56,809 frequent pairs",0.65
+MinHash + LSH (ch. 3),compare every pair of product names,1234423828.0,1168236.0,pairs compared,91.2 % of the similar pairs found,0.09
+Count-Min Sketch (ch. 4),one exact counter per distinct pair in the stream,246.8,64.0,MB of memory,"3.0 % mean overestimate on frequent pairs, never under",25.93
+k-means (ch. 7),—,,39.2,"seconds for 3 runs on 206,209 users",same inertia as scikit-learn,

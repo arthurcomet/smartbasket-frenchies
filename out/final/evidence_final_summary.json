@@ -1,0 +1,43 @@
+{
+  "data": {
+    "Prior orders (used to mine)": "3,214,874",
+    "Basket lines": "32,434,489",
+    "Pairs of products inside baskets": "238,428,378",
+    "Products in the catalogue": "49,688",
+    "Possible pairs of products": "1,234,423,828",
+    "Customers": "206,209",
+    "Unseen test orders (train file, 2+ products)": "124,364"
+  },
+  "pcy_vs_apriori_pairs_counted_pct": 0.65,
+  "lsh_pairs_compared_pct": 0.09,
+  "lsh_recall_pct": 91.2,
+  "cms_pairs_memory_pct_of_exact": 25.93,
+  "kmeans_types": 4,
+  "kmeans_matches_sklearn": {
+    "ours": 21850.294921875,
+    "sklearn": 21850.294921875
+  },
+  "baseline_hit10_pct": 7.38,
+  "agent_ranking_hit10_pct": 10.18,
+  "agent_ranking_gain_vs_baseline_pct": 37.9,
+  "agent": {
+    "model": "solar-pro4",
+    "ranking": "Confidence x log(lift)",
+    "rules_file": "https://raw.githubusercontent.com/arthurcomet/smartbasket-frenchies/main/out/pcy_week11/rules_full_support_0p01.csv",
+    "similar_source": "MinHash + LSH (notebook 06)",
+    "trends_available": true,
+    "shopper_types": 4,
+    "conversations": 11,
+    "answered": 11,
+    "tool_calls_by_tool": {
+      "search_products": 18,
+      "recommend_for_basket": 5,
+      "similar_products": 2,
+      "trending_now": 2,
+      "shopper_type": 1
+    },
+    "searches_retried_after_translation": 0,
+    "errors": []
+  },
+  "agent_evidence_file": "out/agent_final/evidence_final_agent.json"
+}

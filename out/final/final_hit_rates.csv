@@ -1,0 +1,9 @@
+week,method,hit@5_%,hit@10_%,recs_that_are_best_sellers_%
+—,Best-sellers (baseline),5.08,7.38,100.0
+11,"A-Priori 0.05 %, rules by lift",3.09,4.82,
+11,"A-Priori 0.05 %, rules by confidence",6.12,8.74,
+11,"PCY 0.01 %, rules by lift",3.65,5.41,12.1
+11,"PCY 0.01 %, rules by confidence",7.44,10.89,83.7
+12,"PCY 0.01 %, confidence × log(lift), no substitutes",6.79,10.18,64.6
+13,Best-sellers of the shopper type,5.73,8.53,95.6
+13,Confidence × log(lift) × shopper-type boost,6.78,10.28,63.8
