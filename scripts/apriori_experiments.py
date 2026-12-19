@@ -118,9 +118,15 @@ def rss_mb(pid):
         for line in Path(f"/proc/{pid}/status").read_text().splitlines():
             if line.startswith("VmRSS:"):
                 return int(line.split()[1]) * 1024 / 1e6
-    except (FileNotFoundError, ProcessLookupError, PermissionError):
+    except ProcessLookupError:
         return None
-    return None
+    except (FileNotFoundError, PermissionError):
+        pass  # macOS n'a pas /proc : on demande a ps (kilo-octets)
+    try:
+        answer = subprocess.run(["ps", "-o", "rss=", "-p", str(pid)], capture_output=True, text=True, timeout=5)
+        return int(answer.stdout) * 1024 / 1e6
+    except (OSError, ValueError, subprocess.SubprocessError):
+        return None
 
 
 def worker(job_path):
@@ -183,7 +189,7 @@ def bounded_run(job, script, scratch, timeout_s, max_worker_mb):
                 if stop:
                     process.kill()
                     break
-                time.sleep(0.02)
+                time.sleep(0.02 if os.path.exists("/proc/self/status") or os.name == "nt" else 0.1)
             process.wait()
         except BaseException:
             process.kill()

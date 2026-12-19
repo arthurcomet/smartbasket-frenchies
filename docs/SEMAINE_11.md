@@ -1,5 +1,7 @@
 # Semaine 11 — tâches de chacun (équipe de 4)
 
+> Document de travail de la semaine 11, gardé tel quel. Les résultats à jour sont dans le [README](../README.md) et le [rapport final](../reports/final_report.md).
+
 Rapport à rendre avant le **1er décembre 23:59**. Le prof a demandé « more deeper technology » : cette semaine on passe aux **3,2 millions de commandes**, on compare **A-Priori et PCY**, on construit le **premier agent Solar** et on **évalue** contre une baseline.
 
 | Qui | Notebook | Statut | Résultat |

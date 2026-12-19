@@ -33,8 +33,8 @@ Raw runs, timing ranges, sampled worker RSS, rules, source SHA-256 and a per-con
 Limits stop individual workers; they never silently replace a full-data run with a sample.
 
 Run cells in order. A local data directory must contain `order_products__prior.csv` and `products.csv`.
-If no directory is supplied, the notebook downloads the same Kaggle dataset as notebook 01.
-If Kaggle authentication is needed, add `KAGGLE_API_TOKEN` as a Colab secret. Never put a token in a cell.
+The notebook looks in `SB_DATA_DIR`, then in `data/` of the repository (`python scripts/get_data.py`), then on Kaggle.
+In Colab, Kaggle may need a secret named `KAGGLE_API_TOKEN`. Never put a token in a cell.
 """),
     cell("code", '''
 # parametres des experiences et emplacement des fichiers
@@ -43,10 +43,13 @@ import sys
 from pathlib import Path
 from datetime import datetime, timezone
 
-DATA_DIR = os.environ.get("SB_DATA_DIR", "")  # sinon telechargement Kaggle
-OUTPUT_DIR = "out/apriori_" + datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
-REPEATS = 3
-TIMEOUT_S = 300           # limite par repetition, demarrage et export inclus
+ROOT = ".." if os.path.basename(os.getcwd()) == "notebooks" else "."   # repository root: ".." when run from notebooks/, "." in Colab or from the root
+DATA_DIR = os.environ.get("SB_DATA_DIR", "")  # sinon le dossier data/ du repo, sinon telechargement Kaggle
+if not DATA_DIR and (Path(ROOT) / "data" / "order_products__prior.csv").is_file():
+    DATA_DIR = str(Path(ROOT) / "data")
+OUTPUT_DIR = os.path.join(ROOT, "out", "apriori_" + datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S"))
+REPEATS = int(os.environ.get("SB_REPEATS", 3))   # only the timings need 3 repeats, the counts are identical
+TIMEOUT_S = 1800          # limite par repetition (environ 180 s dans Colab), demarrage et export inclus
 MAX_WORKER_MB = 2048      # memoire du processus de calcul, pas celle de tout Colab
 MAX_PAIRS = 5_000_000
 SEED = 42
@@ -121,19 +124,13 @@ The archive below contains results only: no dataset and no credentials.
 In Colab, run the final cell to download it and preserve it before the runtime closes.
 """),
     cell("code", '''
-# archive des resultats et du compte rendu
-import shutil
-archive = shutil.make_archive(str(Path(OUTPUT_DIR).resolve()), "zip", root_dir=OUTPUT_DIR)
-print(archive)
-'''),
-    cell("code", '''
-# telechargement des resultats depuis Colab, facultatif en local
+# archive des resultats et du compte rendu (Colab) ; en local ils sont deja dans out/
 try:
     from google.colab import files
+    import shutil
+    files.download(shutil.make_archive(str(Path(OUTPUT_DIR).resolve()), "zip", root_dir=OUTPUT_DIR))
 except ImportError:
-    print("Local run: results are in", Path(OUTPUT_DIR).resolve())
-else:
-    files.download(archive)
+    print("Results saved in", os.path.relpath(OUTPUT_DIR, ROOT))
 '''),
 ]
 

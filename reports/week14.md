@@ -44,7 +44,7 @@ Finish the project and prepare the final presentation:
 |---|---:|---:|---|
 | PCY (support 0.01 %) | 20,568,480 pairs counted | 134,431 (0.65 %) | same 56,809 frequent pairs |
 | MinHash + LSH | 1,234,423,828 pairs compared | 1,168,236 (0.09 %) | 91.2 % of similar pairs found |
-| Count-Min Sketch | ~247 MB (exact pair counts) | 64 MB (26 %) | 3.0 % mean overestimate, never under |
+| Count-Min Sketch | ≥ 247 MB (exact pair counts) | 64 MB (26 %) | 3.0 % mean overestimate, never under |
 | k-means | — | 39 s for 3 runs on 206,209 users | same inertia as scikit-learn |
 
 The agent's ranking reaches **10.18 % hit@10 against 7.38 % for best-sellers (+38 %)** on 124,364 unseen orders, with only 65 % of its recommendations among the top-100 best-sellers (`final_accuracy.png`).

@@ -10,7 +10,7 @@ Repository: https://github.com/arthurcomet/smartbasket-frenchies
 
 ## 1. Problem
 
-A customer of an online grocery shop describes their basket in plain language ("I'm making tacos, I have ground beef and taco seasoning") and asks what to add. Most shops answer with best-sellers, the same for everyone. We wanted recommendations that fit the basket, with a reason the customer can check, and an assistant that never invents a product or a number.
+A customer of an online grocery shop describes their basket in plain language ("I'm making tacos, I have ground beef and taco seasoning") and asks what to add. Most shops answer with best-sellers, the same for everyone. We wanted recommendations that fit the basket, with a reason the customer can check, and an assistant whose recommendations and numbers come from the data, not from the model.
 
 The project meets the three conditions of the course:
 
@@ -34,13 +34,13 @@ Instacart Market Basket Analysis (Kaggle):
 | Customers | 206,209 |
 | Test orders (train file, never used to mine, 2+ products) | 124,364 |
 
-All work runs in Google Colab with NumPy and pandas. The data is never committed; notebooks read it from a shared Google Drive folder or from Kaggle.
+The work was developed in Google Colab with NumPy and pandas, and also runs on an ordinary computer from a fresh clone (section 8). The data is never committed: `scripts/get_data.py` downloads it from Kaggle.
 
 ## 3. Pipeline
 
 | Stage | Method | Output | Notebook | Agent tool |
 |---|---|---|---|---|
-| 1 | A-Priori, then PCY at support 0.01 % | 113,618 association rules on 3,679 products | 01, 02, 03 | `recommend_for_basket` |
+| 1 | A-Priori, then PCY at support 0.01 % | 113,618 association rules, 3,679 products to recommend | 01, 02, 03 | `recommend_for_basket` |
 | 2 | Evaluation on unseen orders, ranking | confidence × log(lift), substitutes removed | 05, 08 | (its ranking) |
 | 3 | MinHash + LSH on product names | 153,262 similar pairs | 06 | `similar_products` |
 | 4 | Count-Min Sketch on the order stream | counts of products and pairs, trends per hour | 07 | `trending_now` |
@@ -90,7 +90,7 @@ Each product name is a set of words (shingles = words; 4-letter shingles missed 
 
 - 1,168,236 candidate pairs out of 1,234,423,828 (0.09 %), 153,262 verified similar pairs (word Jaccard ≥ 0.5).
 - Recall 91.2 % on a 3,000-product sample checked by brute force; the measured S-curve follows 1 − (1 − s⁴)³⁰ (35.4 % vs 36.5 % at s = 0.3–0.4).
-- 60 % of the top 10 rules by lift, 34 % of the top 100, were **substitutes** (Almond Milk Blueberry Yogurt → Almond Milk Peach Yogurt). They are removed from recommendations and power the `similar_products` tool instead.
+- 60 % of the top 10 rules by lift, 34 % of the top 100, were **substitutes** (Almond Milk Blueberry Yogurt → Almond Milk Peach Yogurt). Such pairs are removed from the recommendations (with a word Jaccard that also ignores words like "organic"), and the LSH pairs power the `similar_products` tool.
 
 ### 4.4 Stream mining: Count-Min Sketch (MMDS ch. 4)
 
@@ -102,13 +102,13 @@ The 32.4 M basket lines are replayed as a stream in the order of a typical week.
 | Products, all | 256 KB | 572 % (rare products collide) |
 | Frequent pairs | 16 MB | 19.0 % |
 | Frequent pairs | 64 MB | 3.0 % |
-| Pairs, exact counting (~20.6 M distinct) | ~247 MB | 0 % |
+| Pairs, exact counting (20.6 M distinct pairs of frequent products alone) | ≥ 247 MB | 0 % |
 
 Within the ε·N bound for 100 % of products; never under. One sketch per hour (25 sketches, 6.4 MB) finds 98.8 % of the exact top-10 trending list: half & half and milk in the morning, onions and garlic at noon.
 
 ### 4.5 Shopper types: k-means (MMDS ch. 7)
 
-Each customer is a vector of 134 aisle shares (square root, so large aisles do not dominate): 206,209 × 134, 110 MB, small enough for plain k-means. Our NumPy implementation (k-means++ start, Lloyd iterations) gives the same inertia as scikit-learn from the same start (21,850.29). k = 4 has the best silhouette between 4 and 10 (notebook 10):
+Each customer is a vector of 134 aisle shares (square root, so large aisles do not dominate): 206,209 × 134, 110 MB, small enough for plain k-means. Our NumPy implementation (k-means++ start, Lloyd iterations) gives the same inertia as scikit-learn from the same start (21,850.29 on a 40,000-customer sample). The silhouette is best at k = 2 (0.095), but two groups say little about shoppers; from k = 4 to 10 the best is k = 4 (0.029), which we kept (notebook 10):
 
 | Shopper type | Customers | Bought more than average |
 |---|---:|---|
@@ -131,7 +131,7 @@ Solar receives the user's message, a system prompt and the description of five t
 | `trending_now` | what sells more at an hour | Count-Min Sketch per hour |
 | `shopper_type` | which type the basket looks like, what that type buys | k-means boosts |
 
-Final test (`out/agent_final/`): **11/11 conversations answered, 28 tool calls, 0 errors**, the right tool each time. Guacamole → cilantro (5.8–6.3× more than average); spaghetti → parmesan, penne, tomato-basil sauce; tacos → avocado, sour cream, chicken; the French request "J'ai des oeufs et du pain" is answered in French; a missing yogurt → five other almond milk yogurts (LSH); "what sells more in the morning" → half & half and milk, with the numbers read correctly; soda, sparkling water, chips and paper towels → "packaged-produce snackers, 59 % sure", with the uncertainty stated; a laptop → "not in our grocery catalog". In a three-turn stir-fry conversation it recommends onion and spinach, then soy sauce alternatives, then the 8 am trends, remembering the context.
+Final test (`out/agent_final/`): **11/11 conversations answered, 28 tool calls, 0 execution errors**. We read the answers ourselves; there is no automatic score of their quality. Guacamole → cilantro (5.8–6.3× more than average); spaghetti → parmesan, penne, tomato-basil sauce; tacos → avocado, sour cream, chicken; the French request "J'ai des oeufs et du pain" is answered in French; a missing yogurt → five other almond milk yogurts (LSH); "what sells more in the morning" → half & half and milk, with the right numbers but one wrong unit ("lines per 1,000 baskets" instead of lines out of 1,000); soda, sparkling water, chips and paper towels → "packaged-produce snackers, 59 % sure", with the uncertainty stated (a debatable guess: "drinks and household" came second with 41 %); a laptop → "not in our grocery catalog". In a three-turn stir-fry conversation it recommends onion and spinach, then soy sauce alternatives, then the 8 am trends, remembering the context.
 
 ## 5. What did not work, and limits
 
@@ -142,11 +142,16 @@ Final test (`out/agent_final/`): **11/11 conversations answered, 28 tool calls, 
 - **Hourly trends are weak** (at most 1.25–1.4× more than usual): staples sell at every hour.
 - **Customers do not form clear clusters** (silhouette 0.03); shopper types explain more than they predict.
 - **The LLM** once turned a 0.5 % share into "50.8 % of orders"; the tool now returns "times more than usual" and "lines out of 1,000".
+- **One false sentence of the agent:** asked for a soy sauce alternative, Solar proposed five sauces from the tool, then added that tamari and coconut aminos "aren't in our data" without searching for them. They are in the catalogue. The prompt limits what Solar recommends, but does not prevent a remark of its own.
+- **The agent only knows the products that appear in a rule** (3,691 of 49,688): rarer products, such as batteries or saffron, are answered with "not in our data".
+- **The ranking was chosen on the test orders** that also give its score: with a dozen rankings and 124,364 orders the bias should be small, but a separate validation set would be cleaner. Plain confidence scores higher (10.89 %); we preferred the ranking with far fewer best-sellers. The test also measures a top 10, while the agent shows 5 products (hit@5: 6.79 % against 5.08 %, +34 %).
+- **PCY's saving is in pass 2:** pass 1 needs a 67 MB bucket array, and the megabytes of both algorithms follow the memory model of the textbook.
+- **The sketch counts, it does not list:** the frequent pairs we checked come from PCY.
 - **The hit-rate** rewards predicting what people buy anyway; a real shop would need an A/B test on added sales. The data is one US service in 2017.
 
 ## 6. Conclusion
 
-Four methods of the course turned 3.2 million orders into tools an LLM can use: PCY made low supports affordable (0.7 % of the counting, same pairs), LSH found similar products with 0.09 % of the comparisons, a Count-Min Sketch counted pairs in a quarter of the memory, and k-means gave readable shopper types. On 124,364 unseen orders the agent's ranking finds 38 % more hidden products than best-sellers, and every number the assistant gives comes from a tool result saved in the transcripts.
+Four methods of the course turned 3.2 million orders into tools an LLM can use: PCY lightened the second pass of A-Priori (0.7 % of the counting, same pairs), LSH found similar products with 0.09 % of the comparisons, a Count-Min Sketch counted pairs in a quarter of the memory, and k-means gave readable shopper types. On 124,364 unseen orders the agent's ranking finds 38 % more hidden products than best-sellers, and every number the assistant gives comes from a tool result saved in the transcripts.
 
 ## 7. Who did what
 
@@ -159,4 +164,4 @@ Four methods of the course turned 3.2 million orders into tools an LLM can use: 
 
 ## 8. Reproduce
 
-Open the notebooks in Colab from GitHub, in order 01 → 12. Data: a Google Drive folder `instacart` with the Kaggle CSV files, or a Colab secret `KAGGLE_API_TOKEN`. The agent needs a Colab secret `UPSTAGE_API_KEY`. Notebook 12 needs nothing: it reads the saved results and rebuilds the final tables and figures in a few seconds.
+Follow the README, section *Reproduce from scratch*. In short: `pip install -r requirements.txt`, `python scripts/run_all.py --check` (1 minute, no data, no key), `python scripts/get_data.py` (downloads the data, no account), `python scripts/run_all.py` (the whole project, 01 → 12). The last step compares the new results with the published ones. The agent calls Solar when `UPSTAGE_API_KEY` is set, and shows the saved conversations otherwise.

@@ -1,5 +1,7 @@
 # Semaine 12 — tâches de chacun (équipe de 4)
 
+> Document de travail de la semaine 12, gardé tel quel. Les résultats à jour sont dans le [README](../README.md) et le [rapport final](../reports/final_report.md).
+
 Cette semaine on ajoute **deux nouvelles méthodes du cours** (MinHash/LSH, chapitre 3, et les flux avec le Count-Min Sketch, chapitre 4), un **meilleur classement** des règles, et un **agent Solar avec 4 outils** qui s'appuie sur les trois méthodes. Tout a déjà tourné sur les vraies données ; chacun pousse sa partie et sait l'expliquer.
 
 | Qui | Notebook | Résultats | Message de commit |

@@ -1,0 +1,9 @@
+# Python 3.10 to 3.14.  Install with:  python -m pip install -r requirements.txt
+numpy>=1.26,<3
+pandas>=2.1,<4
+matplotlib>=3.8,<4
+scipy>=1.11,<2
+scikit-learn>=1.4,<2
+openai>=1.40          # Upstage Solar, through its OpenAI-compatible API (notebooks 04, 09, 11)
+nbconvert>=7.10,<8    # runs the notebooks from the command line
+ipykernel>=6.29

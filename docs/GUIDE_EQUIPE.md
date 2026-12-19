@@ -1,5 +1,7 @@
 # Guide de l'équipe Frenchies
 
+> Document de travail de la semaine 10, gardé tel quel. Les résultats à jour sont dans le [README](../README.md) et le [rapport final](../reports/final_report.md).
+
 À lire une fois en entier (10 min). Tout ce qu'il faut pour travailler sur le projet.
 
 ## 1. Le projet en 30 secondes

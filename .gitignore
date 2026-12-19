@@ -8,3 +8,10 @@ kaggle.json
 *.key
 .ipynb_checkpoints/
 __pycache__/
+
+# local environment and logs
+.venv/
+venv/
+run.log
+nohup.out
+.DS_Store

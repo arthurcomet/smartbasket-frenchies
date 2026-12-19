@@ -38,7 +38,7 @@ The measured S-curve follows the theory 1 − (1 − s⁴)³⁰: 1.5 % of the pa
 
 The sketch never underestimates (checked on every product). Popular products are almost exact; rare products are heavily overestimated by collisions.
 
-Products alone are only 49,677 keys (exact counting ≈ 388 KB), so the sketch matters most for **pairs**: the stream contains 238,428,378 pair occurrences and about 20.6 million distinct pairs (≈ 247 MB to count exactly). Checked on the 56,809 frequent pairs of week 11:
+Products alone are only 49,677 keys (exact counting ≈ 388 KB), so the sketch matters most for **pairs**: the stream contains 238,428,378 pair occurrences and 20.6 million distinct pairs of frequent products alone (at least 247 MB to count exactly). Checked on the 56,809 frequent pairs of week 11:
 
 | Width w | Memory | Mean overestimate of frequent pairs |
 |---:|---:|---:|
